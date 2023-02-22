@@ -1,8 +1,8 @@
 # **Merit Checker**
 
-![image-21](https://user-images.githubusercontent.com/53825204/220586889-582de1ee-b129-4e0b-8721-dd66cf566e67.png)
+![image-10](https://user-images.githubusercontent.com/53825204/220586889-582de1ee-b129-4e0b-8721-dd66cf566e67.png)
 
-![image](https://user-images.githubusercontent.com/53825204/220588269-48a24360-6609-4c02-92b7-5dba589b229c.png)
+![image-11](https://user-images.githubusercontent.com/53825204/220588269-48a24360-6609-4c02-92b7-5dba589b229c.png)
 
 
 # **Address in BI**
