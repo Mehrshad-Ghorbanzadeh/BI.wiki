@@ -41,7 +41,7 @@ None
 
 [Model-Ion Cl penetration](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Model-Ion-Cl-Penetration/)
 
-[Model-OpenSees](https://betaindexsoftware.com/help/model-opensees/)
+[Model-OpenSees](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Model-OpenSees/)
 # **N**
 None
 # **O**
