@@ -1,25 +1,24 @@
-Example 1
-0. Example 1
-[0. Example 1](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#0. Example 1)
+# **Example 1**
 
+[0. Example 1](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#(0.Example1))
 
-1. Steps to prepare this example in BI (before analysis)
+[1. Steps to prepare this example in BI (before analysis)](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#0.Example1)
 
-2. Prepare for FORM Analysis
+[2. Prepare for FORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#0.Example1)
 
-3. Prepare for SORM Analysis
+[3. Prepare for SORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#0.Example1)
 
-4. Prepare for FOTM Analysis
+[4. Prepare for FOTM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#0.Example1)
 
-5. Prepare for Sampling Analysis
+[5. Prepare for Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#0.Example1)
 
-6. Prepare for Histogram Sampling Analysis
+[6. Prepare for Histogram Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#0.Example1)
 
-7. Prepare for Optimization Analysis
+[7. Prepare for Optimization Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#0.Example1)
 
-8. References
+[8. References](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#0.Example1)
 
-0. Example 1
+# **0. Example 1**
 
 This example has a linear limit state function in physical space as Eq. (1) [1–4].
 
