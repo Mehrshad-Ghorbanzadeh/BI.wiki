@@ -1,9 +1,9 @@
 # **Output-FORMOutput**
 
-![image-29](https://user-images.githubusercontent.com/53825204/220593381-85d24414-606a-4d0f-a1a8-0f46f18ed496.png)
+![image-20](https://user-images.githubusercontent.com/53825204/220593381-85d24414-606a-4d0f-a1a8-0f46f18ed496.png)
 
 
-![image-30](https://user-images.githubusercontent.com/53825204/220592573-87eaae22-cdd0-43a3-90d3-14cc6100e1c9.png)
+![image-21](https://user-images.githubusercontent.com/53825204/220592573-87eaae22-cdd0-43a3-90d3-14cc6100e1c9.png)
 
 
 # **Address in BI**
@@ -52,4 +52,4 @@ Step Size Searcher:
 * Show or hide the step size searcher in the output
 
 Plot:
-* Show or hide the Plot in visualization section
+* Show or hide the Plot in the visualization section
