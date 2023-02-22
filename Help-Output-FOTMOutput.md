@@ -1,9 +1,9 @@
 # **Output-FOTMOutput**
 
-![image-37](https://user-images.githubusercontent.com/53825204/220596823-465f7351-d3ae-421c-8d97-d90028caebfd.png)
+![image-22](https://user-images.githubusercontent.com/53825204/220596823-465f7351-d3ae-421c-8d97-d90028caebfd.png)
 
 
-![image-38](https://user-images.githubusercontent.com/53825204/220596267-6e62667b-01a9-49c8-bfa1-76ff12cb17af.png)
+![image-23](https://user-images.githubusercontent.com/53825204/220596267-6e62667b-01a9-49c8-bfa1-76ff12cb17af.png)
 
 # **Address in BI**
 
@@ -39,4 +39,4 @@ Step Size Searcher:
 * Show or hide the step size searcher in the output
 
 Plot:
-* Show or hide the Plot in visualization section
+* Show or hide the Plot in the visualization section
