@@ -51,6 +51,7 @@ The probability density function for random variables is in accordance with Eq. 
 
 ![image-542](https://user-images.githubusercontent.com/53825204/220718499-12ff9ad0-7a4c-4814-9322-a9829f12ecb2.png)
 
+
 ![image-543](https://user-images.githubusercontent.com/53825204/220718510-aca67830-cee3-4b8c-9bf1-106d74096860.png)
 
 
@@ -58,8 +59,6 @@ The probability density function for random variables is in accordance with Eq. 
 
 
 2.1 Generate Nataf Transformation object: Analysis > Transformer
-
-
 
 
 
