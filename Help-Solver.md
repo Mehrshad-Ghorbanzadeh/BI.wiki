@@ -1,8 +1,8 @@
 # **Solver**
 
-![image-58](https://user-images.githubusercontent.com/53825204/220606225-bfb3462e-90cf-4479-9666-c37ac20bf05d.png)
+![image-56](https://user-images.githubusercontent.com/53825204/220606225-bfb3462e-90cf-4479-9666-c37ac20bf05d.png)
 
-![image-59](https://user-images.githubusercontent.com/53825204/220606232-e07b33bd-f3f2-4679-b393-fd67fb9b7631.png)
+![image-57](https://user-images.githubusercontent.com/53825204/220606232-e07b33bd-f3f2-4679-b393-fd67fb9b7631.png)
 
 
 # **Address in BI**
