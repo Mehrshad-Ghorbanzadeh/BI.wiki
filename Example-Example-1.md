@@ -25,23 +25,40 @@ This example has a linear limit state function in physical space as Eq. (1) [1�
 ![image-108](https://user-images.githubusercontent.com/53825204/220625887-5fddef57-04aa-4320-8d27-a3a703584bff.png)
 
 
-Table 1 shows the correlation matrix, the number and statistical moment of random variables for this example.
+Table 1 shows the correlation matrix, the number, and the statistical moment of random variables for this example.
+
+![image-109](https://user-images.githubusercontent.com/53825204/220626123-b1664275-1a8d-4338-9e25-5a7282edecd4.png)
 
 
 The probability density function for random variables is in accordance with Eq. (2).
+
+![image-110](https://user-images.githubusercontent.com/53825204/220626177-87a07b85-c4f1-4b9a-86a0-d18529d8d856.png)
+
 
 # **1. Steps to prepare this example in BI (before analysis):**
 
 1.1 Generate Random Variable object: Define > Variable > RandomVariable
 
+![image-104](https://user-images.githubusercontent.com/53825204/220626201-201fff52-4d03-4dfa-a8f3-65313a7b927f.png)
 
+![image-105](https://user-images.githubusercontent.com/53825204/220626230-cbb0af6a-7319-4e29-8cbc-8830c40d9188.png)
+
+![image-106](https://user-images.githubusercontent.com/53825204/220626267-3082285d-9826-45ef-8a2e-996ec93488c7.png)
 
 
 1.2 Generate Correlation Coefficient object: Define > Correlation
 
+![image-113](https://user-images.githubusercontent.com/53825204/220626288-d6863872-0937-4f92-ad02-527c4326808e.png)
+
+![image-114](https://user-images.githubusercontent.com/53825204/220626307-830a01c1-5e0d-4aa2-a345-0acf85617767.png)
 
 
 1.3 Generate Limit State Function object: Define > Limit State Function
+
+![image-115](https://user-images.githubusercontent.com/53825204/220626325-ec737775-5886-4344-bf16-
+097a75c8d621.png)
+
+![image-116](https://user-images.githubusercontent.com/53825204/220626357-cd84d90f-18c2-4e52-a657-43406440ab25.png)
 
 
 # **2. Prepare for FORM Analysis**
@@ -49,114 +66,179 @@ The probability density function for random variables is in accordance with Eq. 
 
 2.1 Generate Nataf Transformation object: Analysis > Transformer
 
+![image-117](https://user-images.githubusercontent.com/53825204/220626392-02352ad1-8949-4caf-8b60-f439b0aa7f10.png)
+
+![image-118](https://user-images.githubusercontent.com/53825204/220626402-f9796f20-05d2-45a7-8fe2-119e03f1f6ae.png)
 
 
 2.2 Generate Convergence Checker object: Analysis > Convergence Checker
 
+![image-119](https://user-images.githubusercontent.com/53825204/220626417-f77ec385-5acb-4476-87d5-7bddec1c618a.png)
+
+![image-120](https://user-images.githubusercontent.com/53825204/220626430-fba4a760-2c14-41ec-b835-a78ff9a3b312.png)
 
 
 2.3 Generate Step Direction Searcher object: Analysis > Step Direction Searcher
 
+![image-121](https://user-images.githubusercontent.com/53825204/220626443-289ad96d-03d3-44ee-b0c3-dbbfd0921a11.png)
+
+![image-122](https://user-images.githubusercontent.com/53825204/220626453-abe0a91b-c251-444c-84a6-1600e5b09c2b.png)
 
 
 2.4 Generate Merit Checker object: Analysis > Merit Checker
 
+![image-123](https://user-images.githubusercontent.com/53825204/220626467-afa4ba67-8e5a-46a9-8bbb-c03474826500.png)
+
+![image-124](https://user-images.githubusercontent.com/53825204/220626477-e46969d3-4c8f-4530-8d21-25af6934e16a.png)
 
 
 2.5 Generate Step Size Searcher object: Analysis > Step Size Searcher
 
-In this part, you need to insert name of previous object, which is created in step 2.4.
+In this part, you need to insert the name of the previous object, which is created in step 2.4.
 
+![image-125](https://user-images.githubusercontent.com/53825204/220626510-79f3dd44-5e56-43ad-ba0a-bccbd41eecfa.png)
+
+![image-126](https://user-images.githubusercontent.com/53825204/220626519-311310df-2239-46e9-9b8a-1c5dfd11c346.png)
 
 
 2.6 Generate Solver object: Analysis > Solver
 
-In this part, you need to insert names of previous objects, which are created in steps 2.1, 2.2, 2.3, and 2.5.
+In this part, you need to insert the names of previous objects, which are created in steps 2.1, 2.2, 2.3, and 2.5.
 
+![image-127](https://user-images.githubusercontent.com/53825204/220626604-585f3557-9a83-4ee8-8add-fe77283bbc23.png)
+
+![image-128](https://user-images.githubusercontent.com/53825204/220626624-83b1df11-d2a2-40b1-a5d1-2b5fadba0025.png)
 
 
 2.7 Generate Output object: Analysis > Output
 
+![image-129](https://user-images.githubusercontent.com/53825204/220626641-2cd9f36e-e403-4895-a373-edff67b50cb3.png)
+
+![image-130](https://user-images.githubusercontent.com/53825204/220626661-9ec248bd-93e0-43d5-8da2-b407a3e87959.png)
 
 
 2.8 Generate FORM Analysis object: Analysis > FORM Analysis
 
+![image-131](https://user-images.githubusercontent.com/53825204/220626674-63b6b5d9-103b-4892-9917-c9eed6a18cbb.png)
+
+![image-132](https://user-images.githubusercontent.com/53825204/220626683-a265e2e4-af59-4790-bc15-c25f094766ad.png)
 
 
 2.9 Run this FORM Analysis object.
 
 2.10 Show Plot result:
 
+![image-133](https://user-images.githubusercontent.com/53825204/220626702-d072e2a7-6d52-4c50-bc3e-fd3c7ddbd0a3.png)
+
 
 2.11 Show text result:
 
+
+
 # **3. Prepare for SORM Analysis**
+
+![image-134](https://user-images.githubusercontent.com/53825204/220626806-14d77467-8d94-4f73-b5d9-866680105776.png)
 
 
 3.1 Use Solver object in FORM Analysis. Step 2.5 show this object.
 
 3.2 Generate Output object: Analysis > Output
 
+![image-135](https://user-images.githubusercontent.com/53825204/220626842-0c1bd864-4213-42ad-9faa-acd779467b62.png)
+
+![image-136](https://user-images.githubusercontent.com/53825204/220626857-5f3f8f76-2ba8-4e72-9a3d-76b59769d49c.png)
 
 
 3.3 Generate SORM Analysis object: Analysis > SORM Analysis
+
+![image-137](https://user-images.githubusercontent.com/53825204/220626880-e5d080eb-94ab-4d02-ac7c-28e58b3578f4.png)
+
+![image-138](https://user-images.githubusercontent.com/53825204/220626895-816ae31a-fcfb-46d4-b064-de6879208e76.png)
 
 
 
 3.4 Run this SORM Analysis object.
 
-3.5 Plot result is same as FORM Analysis
+3.5 Plot result is the same as FORM Analysis
 
-3.6 Show text result: (After FORM Analysis results, there is SORM Analysis result.)
+3.6 Show text result: (After FORM Analysis results, there is the SORM Analysis result.)
+
+![image-139](https://user-images.githubusercontent.com/53825204/220626956-6feacf29-557a-436d-8046-98509e3b5020.png)
 
 
 # **4. Prepare for FOTM Analysis**
 
 
-4.1 Use Solver object in FORM Analysis. Step 2.5 show this object.
+4.1 Use Solver object in FORM Analysis. Step 2.5 shows this object.
 
 4.2 Generate Output object: Analysis > Output
 
+![image-140](https://user-images.githubusercontent.com/53825204/220626984-6352211a-df61-4501-9633-34f4dc5ff637.png)
 
+![image-141](https://user-images.githubusercontent.com/53825204/220627027-6ff2ace1-6990-48af-8fa8-f33c55e8b9d8.png)
 
 4.3 Generate FOTM Analysis object: Analysis > FOTM Analysis
 
+![image-142](https://user-images.githubusercontent.com/53825204/220627042-07349c6a-90cb-4451-a8bc-379bb0b03136.png)
+
+![image-143](https://user-images.githubusercontent.com/53825204/220627057-4ed2b3b6-fb3d-4c28-8e47-c6bbb2c1b9b5.png)
 
 
 4.4 Run this FOTM Analysis object.
 
 4.5 Show Plot result:
 
+![image-144](https://user-images.githubusercontent.com/53825204/220627092-f01cf60c-4c0f-44db-8e9c-94f65fd94589.png)
+
 
 4.6 Show text result:
+
+![image-145-1024x527](https://user-images.githubusercontent.com/53825204/220627108-c6285639-cf30-4dee-80df-384eb3ea212a.png)
+
 
 # **5. Prepare for Sampling Analysis**
 
 
-5.1 Use Nataf Transformer object in FORM Analysis. Step 2.1 show this object.
+5.1 Use Nataf Transformer object in FORM Analysis. Step 2.1 shows this object.
 
 5.2 Generate Random Number Generator object: Analysis > Random Number Gen
 
+![image-146](https://user-images.githubusercontent.com/53825204/220627154-8c5f7132-ee9f-44b7-8124-d01d390b6d25.png)
+
+![image-147](https://user-images.githubusercontent.com/53825204/220627162-8b897aaf-26cd-4505-ad24-07a7a87e8ddc.png)
 
 
 5.3 Generate Accumulator (Failure Probability) object: Analysis > Accumulator
 
+![image-148](https://user-images.githubusercontent.com/53825204/220627172-c4454fcd-e6f5-4791-94da-60b6b4b9e778.png)
+
+![image-149](https://user-images.githubusercontent.com/53825204/220627193-b4a3f966-6f12-4aef-8015-96c3b86b0111.png)
 
 
 5.4 Generate Output object: Analysis > Output
 
+![image-150](https://user-images.githubusercontent.com/53825204/220627201-f846f914-0643-4cac-a517-8845f7703d32.png)
+
+![image-151](https://user-images.githubusercontent.com/53825204/220627215-8c8cb096-c77e-4211-a4bb-06441dfd9bcb.png)
 
 
 5.5 Generate Sampling Analysis object: Analysis > Sampling Analysis
 
+![image-152](https://user-images.githubusercontent.com/53825204/220627229-3150b486-7abe-4dcc-97da-07647dc11901.png)
+
+![image-153](https://user-images.githubusercontent.com/53825204/220627245-9f878cdb-ec64-4ab9-98cc-0e406703463b.png)
 
 
 5.6 First Run Form Analysis, then run this Sampling Analysis object. (For fast convergence)
 
 5.7 Show Plot result:
 
+![image-154-1024x527](https://user-images.githubusercontent.com/53825204/220627264-28007633-300f-4976-af56-1a6a5a0a68f0.png)
+
 
 5.8 Show text result:
+
+![image-155-1024x309](https://user-images.githubusercontent.com/53825204/220627282-7e2b9ee2-a545-47c9-a65e-b203ebd317cc.png)
 
 
 # **6. Prepare for Histogram Sampling Analysis**
@@ -164,23 +246,39 @@ In this part, you need to insert names of previous objects, which are created in
 
 6.1 Generate Limit State Function object: Define > Limit State Function
 
-Remove “18” from first limit state function in Eq. (1).
+Remove “18” from the first limit state function in Eq. (1).
 
+![image-156](https://user-images.githubusercontent.com/53825204/220627335-bc14c391-fc53-44eb-b388-356c2f668496.png)
+
+![image-157](https://user-images.githubusercontent.com/53825204/220627352-9469f857-62ad-4be1-be63-e5599ec51313.png)
 
 
 6.2 Generate Random Number Generator object: Analysis > Random Number Gen
 
+![image-158](https://user-images.githubusercontent.com/53825204/220627367-f5c8da07-dfbe-4dfb-8c8c-4315508b7a97.png)
+
+![image-159](https://user-images.githubusercontent.com/53825204/220627392-a26e1970-0928-4da2-aa2b-88d168494ebf.png)
 
 
 6.3 Generate Accumulator (Histogram) object: Analysis > Accumulator
 
+![image-160](https://user-images.githubusercontent.com/53825204/220627405-35fe1406-2151-4730-b610-922e53d2c6c2.png)
+
+![image-161](https://user-images.githubusercontent.com/53825204/220627423-2fa29c83-8d76-47c7-87ec-81341b63e08e.png)
 
 
 6.4 Generate Output object: Analysis > Output
 
+![image-162](https://user-images.githubusercontent.com/53825204/220627432-3106090d-7c3a-4a6a-a7bd-f6e65646381f.png)
+
+![image-163](https://user-images.githubusercontent.com/53825204/220627447-9014e6a6-9c1b-4bef-b831-58319a908769.png)
 
 
 6.5 Generate Histogram Sampling Analysis object: Analysis > Hist Sampling Analysis
+
+![image-164](https://user-images.githubusercontent.com/53825204/220627459-f27e87fa-fe3e-4e28-b355-1eca88cba0ac.png)
+
+![image-165](https://user-images.githubusercontent.com/53825204/220627467-ef205fe4-b412-451d-ab1e-824e75521503.png)
 
 
 
@@ -188,14 +286,22 @@ Remove “18” from first limit state function in Eq. (1).
 
 6.7 Show Plot result:
 
+![image-166](https://user-images.githubusercontent.com/53825204/220627484-f8b5a441-6db1-45b2-98ad-e547ec59aa25.png)
+
 
 6.8 Show text result:
+
+![image-167-1024x308](https://user-images.githubusercontent.com/53825204/220627506-c63f31f5-001d-49c7-a849-43963620fed6.png)
 
 
 6.9 To determine the probability of failure, using the CDF diagram in the plot, the CDF value is read at 18, which is equal to 0.996972. Given that the negative sign was omitted from the limit state function, the value of the probability of failure is now obtained: using Eq. (3).
 
+![image-168](https://user-images.githubusercontent.com/53825204/220627533-d3668230-427d-4ced-847f-2dda16968053.png)
+
 
 The reliability index for this failure probability is determined from Eq. (4).
+
+![image-169](https://user-images.githubusercontent.com/53825204/220627550-bfffc192-dbc4-45e1-8abc-3d2e22492f7c.png)
 
 
 # **7. Prepare for Optimization Analysis**
@@ -203,36 +309,54 @@ The reliability index for this failure probability is determined from Eq. (4).
 
 7.1 Generate Output object: Analysis > Output
 
+![image-170](https://user-images.githubusercontent.com/53825204/220627569-8eb43ad5-0fb0-4b48-a501-4a3c17e534e8.png)
+
+![image-171](https://user-images.githubusercontent.com/53825204/220627583-b73f12cb-7c3c-4790-8b9d-f4955cf15700.png)
+
 
 
 7.2 Generate Optimization Analysis object: Analysis > Optimization
 
 TRSQP Method
 
+![image-172](https://user-images.githubusercontent.com/53825204/220627615-f03bc12e-f09d-43f4-a6fb-a9b0525a3cf0.png)
+
+![image-173](https://user-images.githubusercontent.com/53825204/220627626-cbc63db5-2476-49b3-a611-d59e0f1b96a2.png)
 
 
 SLSQP Method
 
+![image-174](https://user-images.githubusercontent.com/53825204/220627645-45a5a4d0-f61a-406c-abf4-de086675052b.png)
+
+![image-175](https://user-images.githubusercontent.com/53825204/220627655-742fd758-bae4-4481-96b6-2db12932747b.png)
 
 
 COBYLA Method
+
+![image-176](https://user-images.githubusercontent.com/53825204/220627668-f44dfc63-c991-4a1d-9d42-9c370b45b525.png)
+
+![image-177](https://user-images.githubusercontent.com/53825204/220627688-2206c58c-4d10-42a2-af5f-b91fb59f2c6a.png)
 
 
 
 7.3 Run this Optimization object.
 
-7.4 Show Plot and Text result of each method:
+7.4 Show the Plot and Text result of each method:
 
 TRSQP Method
 
+![image-178](https://user-images.githubusercontent.com/53825204/220627729-8fb4c7c6-c4fe-4597-b3fa-0af5fb6d58e0.png)
 
 
 SLSQP Method
+
+![image-180](https://user-images.githubusercontent.com/53825204/220627749-3f9f8da0-63c5-4103-a559-dc462ef24c00.png)
 
 
 
 COBYLA Method
 
+![image-182](https://user-images.githubusercontent.com/53825204/220627764-d30c52c5-885a-4000-b4ec-fbb7966db043.png)
 
 # **8. References**
 
