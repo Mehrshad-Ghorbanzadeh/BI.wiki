@@ -11,7 +11,7 @@ None
 # **C**
 [Convergence Checker](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Convergence-Checker/)
 
-[Correlation](https://betaindexsoftware.com/help/correlation/)
+[Correlation](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Correlation/)
 # **D**
 None
 # **E**
