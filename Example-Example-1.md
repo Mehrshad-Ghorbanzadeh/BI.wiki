@@ -28,8 +28,7 @@ Table 1 shows the correlation matrix, the number and statistical moment of rando
 
 The probability density function for random variables is in accordance with Eq. (2).
 
-
-1. Steps to prepare this example in BI (before analysis):
+# **1. Steps to prepare this example in BI (before analysis):**
 
 1.1 Generate Random Variable object: Define > Variable > RandomVariable
 
@@ -43,8 +42,8 @@ The probability density function for random variables is in accordance with Eq. 
 1.3 Generate Limit State Function object: Define > Limit State Function
 
 
+# **2. Prepare for FORM Analysis**
 
-2. Prepare for FORM Analysis
 
 2.1 Generate Nataf Transformation object: Analysis > Transformer
 
@@ -89,8 +88,8 @@ In this part, you need to insert names of previous objects, which are created in
 
 2.11 Show text result:
 
+# **3. Prepare for SORM Analysis**
 
-3. Prepare for SORM Analysis
 
 3.1 Use Solver object in FORM Analysis. Step 2.5 show this object.
 
@@ -109,7 +108,8 @@ In this part, you need to insert names of previous objects, which are created in
 3.6 Show text result: (After FORM Analysis results, there is SORM Analysis result.)
 
 
-4. Prepare for FOTM Analysis
+# **4. Prepare for FOTM Analysis**
+
 
 4.1 Use Solver object in FORM Analysis. Step 2.5 show this object.
 
@@ -128,8 +128,8 @@ In this part, you need to insert names of previous objects, which are created in
 
 4.6 Show text result:
 
+# **5. Prepare for Sampling Analysis**
 
-5. Prepare for Sampling Analysis
 
 5.1 Use Nataf Transformer object in FORM Analysis. Step 2.1 show this object.
 
@@ -157,7 +157,8 @@ In this part, you need to insert names of previous objects, which are created in
 5.8 Show text result:
 
 
-6. Prepare for Histogram Sampling Analysis
+# **6. Prepare for Histogram Sampling Analysis**
+
 
 6.1 Generate Limit State Function object: Define > Limit State Function
 
@@ -195,7 +196,8 @@ Remove “18” from first limit state function in Eq. (1).
 The reliability index for this failure probability is determined from Eq. (4).
 
 
-7. Prepare for Optimization Analysis
+# **7. Prepare for Optimization Analysis**
+
 
 7.1 Generate Output object: Analysis > Output
 
@@ -230,8 +232,8 @@ SLSQP Method
 COBYLA Method
 
 
+# **8. References**
 
-8. References
 
 [1] Ditlevsen O, Madsen HO. Structural Reliability Methods. vol. 178. Wiley New York; 2005.
 
