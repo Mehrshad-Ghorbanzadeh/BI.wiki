@@ -327,7 +327,7 @@ COBYLA Method
 
 
 
-# **8. References**
+# **7. References**
 
 [1] Lu Z-H, Cai C-H, Zhao Y-G. Structural Reliability Analysis Including Correlated Random Variables Based on Third-Moment Transformation. J Struct Eng 2017;143:04017067. https://doi.org/10.1061/(asce)st.1943-541x.0001801.
 
