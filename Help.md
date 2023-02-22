@@ -53,7 +53,7 @@ None
 
 [Output-SamplingOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-SamplingOutput/)
 
-[Output-SamplingHistOutpot](https://betaindexsoftware.com/help/output-samplinghistoutput/)
+[Output-SamplingHistOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-SamplingHistOutput/)
 
 [Output-FOTMOutpot](https://betaindexsoftware.com/help/output-fotmoutput/)
 
