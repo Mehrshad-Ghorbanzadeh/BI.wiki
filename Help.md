@@ -21,7 +21,7 @@ None
 
 [FOTM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-FOTM-Analysis/)
 
-[Fast AIntegration](https://betaindexsoftware.com/help/fast-integration/)
+[Fast AIntegration](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Fast-Integration/)
 # **G**
 None
 # **H**
