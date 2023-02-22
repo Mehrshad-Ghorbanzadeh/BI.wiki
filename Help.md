@@ -19,7 +19,7 @@ None
 # **F**
 [FORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-FORM-Analysis/)
 
-[FOTM Analysis](https://betaindexsoftware.com/help/fotm-analysis/)
+[FOTM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-FOTM-Analysis/)
 
 [Fast AIntegration](https://betaindexsoftware.com/help/fast-integration/)
 # **G**
