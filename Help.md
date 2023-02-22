@@ -57,7 +57,7 @@ None
 
 [Output-FOTMOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-FOTMOutput/)
 
-[Output-OptimizationOutpot](https://betaindexsoftware.com/help/output-optimizationoutput/)
+[Output-OptimizationOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-OptimizationOutput/)
 
 [Output-PointEstimationOutpot](https://betaindexsoftware.com/help/output-pointestimationoutput/)
 
