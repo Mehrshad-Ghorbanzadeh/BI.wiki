@@ -1,8 +1,8 @@
 # **Poisson Point Process**
 
-![image-50](https://user-images.githubusercontent.com/53825204/220601674-0895fe69-79ab-48b9-8c16-ae495840b347.png)
+![image-48](https://user-images.githubusercontent.com/53825204/220601674-0895fe69-79ab-48b9-8c16-ae495840b347.png)
 
-![image-51](https://user-images.githubusercontent.com/53825204/220601682-49d04212-e77d-4d7c-96d9-1ecba41a38e9.png)
+![image-49](https://user-images.githubusercontent.com/53825204/220601682-49d04212-e77d-4d7c-96d9-1ecba41a38e9.png)
 
 
 # **Address in BI**
@@ -24,7 +24,7 @@ Limit State Function:
 * Name of a Limit State Function object which is defined before
 
 Time Period:
-* It is an integer number which is considered as time interval (0, T]
+* It is an integer number that is considered as a time interval (0, T]
 
 Transformer:
 * Name of a Transformer object which is defined before
