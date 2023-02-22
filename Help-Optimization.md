@@ -1,9 +1,9 @@
 # **Optimization**
 
-![image-27](https://user-images.githubusercontent.com/53825204/220591761-45dd177d-2d08-4148-bf4a-9d05c2551dc3.png)
+![image-16](https://user-images.githubusercontent.com/53825204/220591761-45dd177d-2d08-4148-bf4a-9d05c2551dc3.png)
 
 
-![image-28](https://user-images.githubusercontent.com/53825204/220591762-41c8be99-9558-4104-a9a1-022979a7f1b0.png)
+![image-17](https://user-images.githubusercontent.com/53825204/220591762-41c8be99-9558-4104-a9a1-022979a7f1b0.png)
 
 
 # **Address in BI**
