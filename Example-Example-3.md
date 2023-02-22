@@ -38,7 +38,7 @@ The probability density function for random variables is in accordance with Eq. 
 
 1.1 Generate Random Variable object: Define > Variable > RandomVariable
 
-![image-188](https://user-images.githubusercontent.com/53825204/220646411-98bec07e-0106-45ab-ab14-b880ff61827c.png)
+![image-2311](https://user-images.githubusercontent.com/53825204/220646411-98bec07e-0106-45ab-ab14-b880ff61827c.png)
 
 ![image-231](https://user-images.githubusercontent.com/53825204/220646434-810169ec-eece-4e57-8449-892b5d711d02.png)
 
