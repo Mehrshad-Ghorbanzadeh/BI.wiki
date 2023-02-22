@@ -91,7 +91,7 @@ None
 
 [Transformer-Nataf](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Transformer-Nataf/)
 
-[Transformer-NoCorrelation](https://betaindexsoftware.com/help/transformer-nocorrelation/)
+[Transformer-NoCorrelation](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Transformer-NoCorrelation/)
 # **U**
 None
 # **V**
