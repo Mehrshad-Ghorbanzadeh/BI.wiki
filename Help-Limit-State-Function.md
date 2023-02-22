@@ -1,8 +1,8 @@
 # **Limit State Function**
-![image-19](https://user-images.githubusercontent.com/53825204/220584743-05ff68d8-bdb0-4bb1-a301-461644c16c53.png)
+![image-8](https://user-images.githubusercontent.com/53825204/220584743-05ff68d8-bdb0-4bb1-a301-461644c16c53.png)
 
 
-![image-20](https://user-images.githubusercontent.com/53825204/220584760-65a3b879-65ea-4393-a2ed-750b8e29576b.png)
+![image-9](https://user-images.githubusercontent.com/53825204/220584760-65a3b879-65ea-4393-a2ed-750b8e29576b.png)
 
 
 # **Address in BI**
