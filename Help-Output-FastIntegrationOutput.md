@@ -1,9 +1,9 @@
 # **Output-FastIntegrationOutput**
 
-![image-43](https://user-images.githubusercontent.com/53825204/220599236-8f58dcd5-7c95-4157-a3ef-d29c75e6b093.png)
+![image-18](https://user-images.githubusercontent.com/53825204/220599236-8f58dcd5-7c95-4157-a3ef-d29c75e6b093.png)
 
 
-![image-45](https://user-images.githubusercontent.com/53825204/220599247-54834b9d-2f45-40da-a3da-09cf26ab1f21.png)
+![image-19](https://user-images.githubusercontent.com/53825204/220599247-54834b9d-2f45-40da-a3da-09cf26ab1f21.png)
 
 # **Address in BI**
 
@@ -27,4 +27,4 @@ Mui, MUij, h0:
 * Show or hide the mean value of analysis in the output
 
 Plot:
-* Show or hide the Plot in visualization section
+* Show or hide the Plot in the visualization section
