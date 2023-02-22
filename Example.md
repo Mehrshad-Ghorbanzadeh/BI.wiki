@@ -8,11 +8,13 @@
 # **Example 2**
 
 ![image-305](https://user-images.githubusercontent.com/53825204/220671502-778fc3f0-f863-48c6-8ee2-ba3521ce7823.png)
+
 [View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-2)   Download
 
 
 # **Example 3**
 ![image-306](https://user-images.githubusercontent.com/53825204/220671605-f4d128c1-a61e-4057-bb65-ae5e1187b9ef.png)
+
 [View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-3)   Download
 
 
