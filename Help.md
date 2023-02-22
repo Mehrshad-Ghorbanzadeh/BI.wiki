@@ -87,7 +87,7 @@ None
 
 [Step Size Searcher-Fixed](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Step-Size-Searcher-Fixed/)
 # **T**
-[Time Function](https://betaindexsoftware.com/help/time-function/)
+[Time Function](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Time-Function/)
 
 [Transformer-Nataf](https://betaindexsoftware.com/help/transformer-nataf/)
 
