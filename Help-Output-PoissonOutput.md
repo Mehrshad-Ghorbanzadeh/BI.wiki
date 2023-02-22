@@ -1,8 +1,8 @@
 # **Output-PoissonOutput**
 
-![image-46](https://user-images.githubusercontent.com/53825204/220599782-5137caff-148e-45b9-8d88-e0c15fd4c940.png)
+![image-28](https://user-images.githubusercontent.com/53825204/220599782-5137caff-148e-45b9-8d88-e0c15fd4c940.png)
 
-![image-47](https://user-images.githubusercontent.com/53825204/220599792-f5e0c470-b0ae-4a48-8050-d7c39838f421.png)
+![image-29](https://user-images.githubusercontent.com/53825204/220599792-f5e0c470-b0ae-4a48-8050-d7c39838f421.png)
 
 
 # **Address in BI**
@@ -33,4 +33,4 @@ Correlation Matrix:
 * Show or hide the correlation matrix in the output
 
 Plot:
-* Show or hide the Plot in visualization section
+* Show or hide the Plot in the visualization section
