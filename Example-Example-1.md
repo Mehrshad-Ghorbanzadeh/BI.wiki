@@ -1,6 +1,6 @@
 # **Example 1**
 
-[0. Example 1](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#(0.Example1))
+[0. Example 1](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#(0. Example 1))
 
 [1. Steps to prepare this example in BI (before analysis)](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help/#0.Example1)
 
