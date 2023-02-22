@@ -244,41 +244,52 @@ In this part, you need to insert the names of previous objects, which are create
 
 5.1 Generate Output object: Analysis > Output
 
+![image-373](https://user-images.githubusercontent.com/53825204/220689699-4f4e0108-a30d-448d-a9b8-2eba6b130de6.png)
 
+![image-374](https://user-images.githubusercontent.com/53825204/220689753-af4d2aaf-24e4-420d-b186-426e1bc774a0.png)
 
 
 5.2 Generate Optimization Analysis object: Analysis > Optimization
 
 TRSQP Method
 
+![image-375](https://user-images.githubusercontent.com/53825204/220689796-fffc1fa7-8844-45c7-ba10-3b8b2d31f980.png)
+
+![image-376](https://user-images.githubusercontent.com/53825204/220689829-abb8fdb0-17e7-4702-ba74-a9226efdca2d.png)
 
 
 
 SLSQP Method
 
+![image-377](https://user-images.githubusercontent.com/53825204/220689870-82206929-1551-43f4-b2f8-57ff34878a66.png)
 
+![image-378](https://user-images.githubusercontent.com/53825204/220689888-dd4aab1c-5ad3-448c-bedd-78a12d5b2509.png)
 
 
 COBYLA Method
 
+![image-379](https://user-images.githubusercontent.com/53825204/220689951-76f26e5b-4d52-46be-be19-3a456653d83f.png)
+
+
+![image-380](https://user-images.githubusercontent.com/53825204/220689999-33321983-cb0d-4e8e-8cab-97026c5eefc3.png)
 
 
 
 
+5.3 Run this Optimization object.
 
-
-6.3 Run this Optimization object.
-
-6.4 Show the Plot and Text result of each method:
+5.4 Show the Plot and Text result of each method:
 
 TRSQP Method
 
 
+![image-381](https://user-images.githubusercontent.com/53825204/220690149-c7ef9121-59e7-40d6-abc4-32d2ba9fd5ae.png)
 
 
 
 SLSQP Method
 
+![image-382](https://user-images.githubusercontent.com/53825204/220690203-065d2f12-107b-4760-ba07-3ed50cec22ce.png)
 
 
 
@@ -286,6 +297,7 @@ SLSQP Method
 
 COBYLA Method
 
+![image-383](https://user-images.githubusercontent.com/53825204/220690229-27dacaf7-0867-4927-a79a-488b0beaa82b.png)
 
 
 
