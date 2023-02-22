@@ -1,8 +1,8 @@
 # **Transformer-Nataf**
 
-![image-70](https://user-images.githubusercontent.com/53825204/220610657-e81b51a2-a370-4ebc-86a9-15b9c9dd3fe3.png)
+![image-68](https://user-images.githubusercontent.com/53825204/220610657-e81b51a2-a370-4ebc-86a9-15b9c9dd3fe3.png)
 
-![image-71](https://user-images.githubusercontent.com/53825204/220610669-9715e42e-93d2-4e0a-9957-1f4fbfbe1964.png)
+![image-69](https://user-images.githubusercontent.com/53825204/220610669-9715e42e-93d2-4e0a-9957-1f4fbfbe1964.png)
 
 # **Address in BI**
 
