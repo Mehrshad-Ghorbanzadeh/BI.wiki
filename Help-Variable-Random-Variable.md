@@ -1,4 +1,4 @@
-# **Variable-Constant Variable**
+# **VVariable-Random Variable**
 
 ![image-76](https://user-images.githubusercontent.com/53825204/220611349-04f61e62-e1f1-4a63-a0fb-b1e35c348e2a.png)
 
