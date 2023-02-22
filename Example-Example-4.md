@@ -10,7 +10,7 @@
 
 [4. Prepare for Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-4#4-prepare-for-sampling-analysis)
 
-5. Prepare for Optimization Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-4#5-prepare-for-optimization-analysis)
+[5. Prepare for Optimization Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-4#5-prepare-for-optimization-analysis)
 
 [6. References](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-4#6-references)
 
