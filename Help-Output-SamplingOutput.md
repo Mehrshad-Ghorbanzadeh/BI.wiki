@@ -1,8 +1,8 @@
 # **Output-SamplingOutput**
 
-![image-33](https://user-images.githubusercontent.com/53825204/220594885-4db91d21-f588-475f-84e8-97211891bde7.png)
+![image-32](https://user-images.githubusercontent.com/53825204/220594885-4db91d21-f588-475f-84e8-97211891bde7.png)
 
-![image-34](https://user-images.githubusercontent.com/53825204/220594896-0b9c72d0-a629-4ec7-a300-7d984820ebc9.png)
+![image-33](https://user-images.githubusercontent.com/53825204/220594896-0b9c72d0-a629-4ec7-a300-7d984820ebc9.png)
 
 # **Address in BI**
 
@@ -35,4 +35,4 @@ Correlation Matrix:
 * Show or hide the correlation matrix in the output
 
 Plot:
-* Show or hide the Plot in visualization section
+* Show or hide the Plot in the visualization section
