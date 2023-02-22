@@ -1,3 +1,5 @@
+
+![NewIcon2-2](https://user-images.githubusercontent.com/53825204/220556410-7b4df65e-04d0-4ac5-84b3-f893b7510e7c.png)
 # Beta Index
 
 Welcome to the BI wiki!
