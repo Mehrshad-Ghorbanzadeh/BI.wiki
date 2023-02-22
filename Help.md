@@ -79,7 +79,7 @@ None
 
 [Solver](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Solver/)
 
-[SORM Analysis](https://betaindexsoftware.com/help/sorm-analysis/)
+[SORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-SORM-Analysis/)
 
 [Step Direction Searcher](https://betaindexsoftware.com/help/step-direction-searcher/)
 
