@@ -75,7 +75,7 @@ None
 
 [Response](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Response/)
 # **S**
-[Sampling Analysis](https://betaindexsoftware.com/help/sampling-analysis/)
+[Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Sampling-Analysis/)
 
 [Solver](https://betaindexsoftware.com/help/solver/)
 
