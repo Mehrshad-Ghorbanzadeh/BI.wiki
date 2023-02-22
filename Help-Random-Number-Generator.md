@@ -1,8 +1,8 @@
 # **Random Number Generator**
 
-![image-52](https://user-images.githubusercontent.com/53825204/220604698-1a43fde3-7d01-48b1-9319-d15068e75f6f.png)
+![image-50](https://user-images.githubusercontent.com/53825204/220604698-1a43fde3-7d01-48b1-9319-d15068e75f6f.png)
 
-![image-53](https://user-images.githubusercontent.com/53825204/220604721-80b51957-aeb6-4ddc-b81c-7e074fc50768.png)
+![image-51](https://user-images.githubusercontent.com/53825204/220604721-80b51957-aeb6-4ddc-b81c-7e074fc50768.png)
 
 
 # **Address in BI**
