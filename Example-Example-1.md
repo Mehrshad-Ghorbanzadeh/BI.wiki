@@ -22,6 +22,8 @@
 
 This example has a linear limit state function in physical space as Eq. (1) [1–4].
 
+![image-108](https://user-images.githubusercontent.com/53825204/220625887-5fddef57-04aa-4320-8d27-a3a703584bff.png)
+
 
 Table 1 shows the correlation matrix, the number and statistical moment of random variables for this example.
 
