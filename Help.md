@@ -51,7 +51,7 @@ None
 
 [Output-SORMOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-SORMOutput/)
 
-[Output-SamplingOutpot](https://betaindexsoftware.com/help/output-samplingoutput/)
+[Output-SamplingOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-SamplingOutput/)
 
 [Output-SamplingHistOutpot](https://betaindexsoftware.com/help/output-samplinghistoutput/)
 
