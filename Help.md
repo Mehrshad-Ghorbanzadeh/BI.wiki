@@ -39,7 +39,7 @@ None
 # **M**
 [Merit Checker](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Merit-Checker/)
 
-[Model-Ion Cl penetration](https://https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Model-Ion-Cl-Penetration/)
+[Model-Ion Cl penetration](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Model-Ion-Cl-Penetration/)
 
 [Model-OpenSees](https://betaindexsoftware.com/help/model-opensees/)
 # **N**
