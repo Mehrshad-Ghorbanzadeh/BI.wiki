@@ -170,7 +170,6 @@ In this part, you need to insert the names of previous objects, which are create
 3.3 Generate SORM Analysis object: Analysis > SORM Analysis
 
 
-![image-207](https://user-images.githubusercontent.com/53825204/220647889-ddf25f77-e154-48f8-a822-cc75af9dbc7b.png)
 
 
 
