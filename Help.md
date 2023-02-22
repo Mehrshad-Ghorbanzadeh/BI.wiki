@@ -97,7 +97,7 @@ None
 # **V**
 [Variable-Random Variable](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Variable-Random-Variable/)
 
-[Variable-Constant Variable](https://betaindexsoftware.com/help/variable-constant-variable/)
+[Variable-Constant Variable](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Variable-Constant-Variable/)
 # **W**
 None
 # **X**
