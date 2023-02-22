@@ -33,7 +33,7 @@ None
 # **K**
 None
 # **L**
-[Landa Function](https://betaindexsoftware.com/help/landa-function/)
+[Landa Function](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Landa-Function/)
 
 [Limit State Function](https://betaindexsoftware.com/help/limit-state-function/)
 # **M**
