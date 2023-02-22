@@ -2,7 +2,7 @@
 
 [0. Example 1](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#(0.))
 
-[1. Steps to prepare this example in BI (before analysis)](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#1.)
+[1. Steps to prepare this example in BI (before analysis)](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#1-steps-to-prepare-this-example-in-bi-before-analysis)
 
 [dd](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#1-steps-to-prepare-this-example-in-bi-before-analysis)
 
