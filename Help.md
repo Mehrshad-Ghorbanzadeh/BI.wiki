@@ -33,9 +33,9 @@ None
 # **K**
 None
 # **L**
-[Landa Function](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Limit-State-Function/)
+[Landa Function](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Landa-Function/)
 
-[Limit State Function](https://betaindexsoftware.com/help/limit-state-function/)
+[Limit State Function](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Limit-State-Function/)
 # **M**
 [Merit Checker](https://betaindexsoftware.com/help/merit-checker/)
 
