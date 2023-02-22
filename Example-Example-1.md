@@ -133,14 +133,12 @@ In this part, you need to insert the names of previous objects, which are create
 
 2.11 Show text result:
 
+![image-134](https://user-images.githubusercontent.com/53825204/220628976-c5d4e1f2-0cc5-4612-b279-ccfc34e89001.png)
 
 
 # **3. Prepare for SORM Analysis**
 
-![image-134](https://user-images.githubusercontent.com/53825204/220626806-14d77467-8d94-4f73-b5d9-866680105776.png)
-
-
-3.1 Use Solver object in FORM Analysis. Step 2.5 show this object.
+3.1 Use Solver object in FORM Analysis. Step 2.5 shows this object.
 
 3.2 Generate Output object: Analysis > Output
 
