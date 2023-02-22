@@ -17,7 +17,7 @@ None
 # **E**
 None
 # **F**
-[FORM Analysis](https://betaindexsoftware.com/help/form-analysis/)
+[FORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-FORM-Analysis/)
 
 [FOTM Analysis](https://betaindexsoftware.com/help/fotm-analysis/)
 
