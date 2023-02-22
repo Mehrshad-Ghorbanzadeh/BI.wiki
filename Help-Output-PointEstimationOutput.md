@@ -1,8 +1,8 @@
 # **Output-PointEstimationOutput**
 
-![image-41](https://user-images.githubusercontent.com/53825204/220598502-8611ec76-d903-448e-bcb8-da38aeb114aa.png)
+![image-26](https://user-images.githubusercontent.com/53825204/220598502-8611ec76-d903-448e-bcb8-da38aeb114aa.png)
 
-![image-42](https://user-images.githubusercontent.com/53825204/220598520-82cb177b-4c32-4e26-b5ff-cc652c7bcf12.png)
+![image-27](https://user-images.githubusercontent.com/53825204/220598520-82cb177b-4c32-4e26-b5ff-cc652c7bcf12.png)
 
 
 # **Address in BI**
@@ -27,4 +27,4 @@ Moment of Random Variable:
 * Show or hide the moment results of a random variable in the output
 
 Moment of Limit State Function:
-* Show or hide the moment results of Limit State Function in output
+* Show or hide the moment results of the Limit State Function in the output
