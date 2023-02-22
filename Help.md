@@ -77,7 +77,7 @@ None
 # **S**
 [Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Sampling-Analysis/)
 
-[Solver](https://betaindexsoftware.com/help/solver/)
+[Solver](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Solver/)
 
 [SORM Analysis](https://betaindexsoftware.com/help/sorm-analysis/)
 
