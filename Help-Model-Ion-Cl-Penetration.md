@@ -1,7 +1,7 @@
 # **Model-Ion Cl Penetration**
-![image-23](https://user-images.githubusercontent.com/53825204/220588667-0908e949-3183-472f-be49-f13677041404.png)
+![image-12](https://user-images.githubusercontent.com/53825204/220588667-0908e949-3183-472f-be49-f13677041404.png)
 
-![image-24](https://user-images.githubusercontent.com/53825204/220588697-060b98b8-c052-42a2-b461-16ca682b66f4.png)
+![image-13](https://user-images.githubusercontent.com/53825204/220588697-060b98b8-c052-42a2-b461-16ca682b66f4.png)
 
 
 # **Address in BI**
