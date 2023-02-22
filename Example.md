@@ -28,11 +28,9 @@
 
 # **Example 5**
 
-[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-5) [Download]
 ![image-308](https://user-images.githubusercontent.com/53825204/220671754-c2af0ffc-7f7d-4e18-8642-6375ca6affeb.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805591/Example_5.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-5) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805591/Example_5.zip)
 
 
 # **Example 6**
