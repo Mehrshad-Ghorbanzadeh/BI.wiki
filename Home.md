@@ -1,1 +1,6 @@
+# Beta Index
+## Beta Index
+### Beta Index
 Welcome to the BI wiki!
+
+Thanks for your interest in Beta Index (BI) software. BI is a new computer program that includes the classical methods, the novel time-dependent, and time-independent reliability analysis techniques in its architecture. Moreover, the software has no limitation to expressing modeling uncertainties by random variables. In other words, it covers reliability problems including structural models with multiple complexities and an implicit or explicit limit state function considering the correlation between random variables. BI is developed by object-oriented Python programming language and its user interface is prepared using the PyQT library. For more information, see the [Examples](https://betaindexsoftware.com/examples/), [HELP](https://betaindexsoftware.com/help/), and [EULA](https://betaindexsoftware.com/end-user-license-agreement/) pages.
