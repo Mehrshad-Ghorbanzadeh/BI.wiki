@@ -1,8 +1,8 @@
 # **Fast Integration**
 
-![image-13](https://user-images.githubusercontent.com/53825204/220573141-edf4565e-42e2-4a3d-bcf8-315afc572737.png)
+![image-40](https://user-images.githubusercontent.com/53825204/220573141-edf4565e-42e2-4a3d-bcf8-315afc572737.png)
 
-![image-14](https://user-images.githubusercontent.com/53825204/220573160-478b3565-0e6e-425d-a95c-6f84944a258d.png)
+![image-41](https://user-images.githubusercontent.com/53825204/220573160-478b3565-0e6e-425d-a95c-6f84944a258d.png)
 
 
 # **Address in BI**
