@@ -87,9 +87,7 @@ The probability density function for random variables is in accordance with Eq. 
 
 2.3 Generate Step Direction Searcher object: Analysis > Step Direction Searcher
 
-![image-121](https://user-images.githubusercontent.com/53825204/220626443-289ad96d-03d3-44ee-b0c3-dbbfd0921a11.png)
 
-![image-122](https://user-images.githubusercontent.com/53825204/220626453-abe0a91b-c251-444c-84a6-1600e5b09c2b.png)
 
 
 2.4 Generate Merit Checker object: Analysis > Merit Checker
