@@ -66,17 +66,13 @@ The probability density function for random variables is in accordance with Eq. 
 2.2 Generate Output object: Analysis > Output
 
 
-![image-531](https://user-images.githubusercontent.com/53825204/220714967-af7fab60-4ea4-465f-82c9-76245cf41690.png)
 
-![image-532](https://user-images.githubusercontent.com/53825204/220714983-458c8ed4-4b81-493f-8463-c405575d3e61.png)
 
 
 2.3 Generate Point Estimation Analysis object: Analysis > Point Estimation Analysis
 
 
-![image-533](https://user-images.githubusercontent.com/53825204/220715059-728e3e30-2d6e-4756-a67f-4ecc53f753ae.png)
 
-![image-534](https://user-images.githubusercontent.com/53825204/220715066-14eca6ea-bdc7-484a-954e-9ac9db164cb6.png)
 
 
 2.4 Run this Point Estimation Analysis object.
@@ -84,7 +80,7 @@ The probability density function for random variables is in accordance with Eq. 
 
 2.5 Show text result:
 
-![image-535](https://user-images.githubusercontent.com/53825204/220715145-95e4ac9f-3004-4277-91c5-91e27b82e677.png)
+
 
 
 # **3. References**
