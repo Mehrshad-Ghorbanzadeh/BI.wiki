@@ -89,7 +89,7 @@ None
 # **T**
 [Time Function](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Time-Function/)
 
-[Transformer-Nataf](https://betaindexsoftware.com/help/transformer-nataf/)
+[Transformer-Nataf](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Transformer-Nataf/)
 
 [Transformer-NoCorrelation](https://betaindexsoftware.com/help/transformer-nocorrelation/)
 # **U**
