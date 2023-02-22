@@ -1,8 +1,8 @@
 # **Hist Sampling Analysis**
 
-![image-15](https://user-images.githubusercontent.com/53825204/220575410-8d05858e-24cf-43fe-8be9-2c49d4cb9ab9.png)
+![image-4](https://user-images.githubusercontent.com/53825204/220575410-8d05858e-24cf-43fe-8be9-2c49d4cb9ab9.png)
 
-![image](https://user-images.githubusercontent.com/53825204/220576151-8a5301a5-8208-47d6-983b-50727d3fcb6f.png)
+![image-5](https://user-images.githubusercontent.com/53825204/220576151-8a5301a5-8208-47d6-983b-50727d3fcb6f.png)
 
 
 # **Address in BI**
