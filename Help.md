@@ -1,6 +1,6 @@
 # A
-https://betaindexsoftware.com/help/accumulator-failure-probability/
-https://betaindexsoftware.com/help/accumulator-histogram/
+[Accumulator-Failure Probability](https://betaindexsoftware.com/help/accumulator-failure-probability/)
+[Accumulator-Histogram](https://betaindexsoftware.com/help/accumulator-histogram/)
 # B
 None
 # C
