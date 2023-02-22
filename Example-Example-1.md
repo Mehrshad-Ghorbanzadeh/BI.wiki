@@ -4,19 +4,19 @@
 
 [1. Steps to prepare this example in BI (before analysis)](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#1-steps-to-prepare-this-example-in-bi-before-analysis)
 
-[2. Prepare for FORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#2.)
+[2. Prepare for FORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#2-prepare-for-form-analysis)
 
-[3. Prepare for SORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#3.)
+[3. Prepare for SORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#3-prepare-for-sorm-analysis)
 
-[4. Prepare for FOTM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#4.)
+[4. Prepare for FOTM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#4-prepare-for-fotm-analysis)
 
-[5. Prepare for Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#5.)
+[5. Prepare for Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#5-prepare-for-sampling-analysis)
 
-[6. Prepare for Histogram Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#6.)
+[6. Prepare for Histogram Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#6-prepare-for-histogram-sampling-analysis)
 
-[7. Prepare for Optimization Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#7.)
+[7. Prepare for Optimization Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#7-prepare-for-optimization-analysis)
 
-[8. References](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#8.)
+[8. References](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#8-references)
 
 # **0. Example 1**
 
