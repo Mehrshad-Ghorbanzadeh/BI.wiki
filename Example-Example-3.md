@@ -12,9 +12,9 @@
 
 [5. Prepare for Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-3#5-prepare-for-sampling-analysis)
 
-[6. Prepare for Optimization Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-3#7-prepare-for-optimization-analysis)
+[6. Prepare for Optimization Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-3#6-prepare-for-optimization-analysis)
 
-[7. References](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-3#8-references)
+[7. References](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-3#7-references)
 
 # **0. Example 3**
 
