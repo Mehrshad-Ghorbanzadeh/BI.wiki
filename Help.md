@@ -71,7 +71,7 @@ None
 # **Q**
 None
 # **R**
-[Random Number Gen](https://betaindexsoftware.com/help/random-number-generator/)
+[Random Number Gen](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Random-Number-Generator/)
 
 [Response](https://betaindexsoftware.com/help/response/)
 # **S**
