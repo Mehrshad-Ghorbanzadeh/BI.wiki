@@ -73,7 +73,7 @@ None
 # **R**
 [Random Number Gen](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Random-Number-Generator/)
 
-[Response](https://betaindexsoftware.com/help/response/)
+[Response](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Response/)
 # **S**
 [Sampling Analysis](https://betaindexsoftware.com/help/sampling-analysis/)
 
