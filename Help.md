@@ -67,7 +67,7 @@ None
 # P
 [Point Estimation](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Point-Estimation/)
 
-[Poisson Point Estimation](https://betaindexsoftware.com/help/poisson-point-process/)
+[Poisson Point Estimation](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Poisson-Point-Process/)
 # **Q**
 None
 # **R**
