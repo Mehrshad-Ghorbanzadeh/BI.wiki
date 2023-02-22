@@ -1,8 +1,8 @@
 # **Output-SORMOutput**
 
-![image-31](https://user-images.githubusercontent.com/53825204/220593935-764206a8-a80d-405c-b34b-4d8350d518ed.png)
+![image-34](https://user-images.githubusercontent.com/53825204/220593935-764206a8-a80d-405c-b34b-4d8350d518ed.png)
 
-![image-32](https://user-images.githubusercontent.com/53825204/220593944-1f9fbd5b-4c85-4858-bef0-ad766320557d.png)
+![image-35](https://user-images.githubusercontent.com/53825204/220593944-1f9fbd5b-4c85-4858-bef0-ad766320557d.png)
 
 
 
@@ -52,4 +52,4 @@ Step Size Searcher:
 * Show or hide the step size searcher in the output
 
 Plot:
-* Show or hide the Plot in visualization section
+* Show or hide the Plot in the visualization section
