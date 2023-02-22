@@ -26,6 +26,6 @@ Target Coefficient Of Variation:
 * A float number as the target coefficient of variation of sampling
 
 Random Number Generator:
-* Name of a Random Number Generator object which defined before
+* Name of a Random Number Generator object defined before
 
 
