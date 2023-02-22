@@ -1,8 +1,8 @@
 # **Time Function**
 
-![image-68](https://user-images.githubusercontent.com/53825204/220610154-73ae854e-0e67-478f-aa8b-803011b12d30.png)
+![image-66](https://user-images.githubusercontent.com/53825204/220610154-73ae854e-0e67-478f-aa8b-803011b12d30.png)
 
-![image-69](https://user-images.githubusercontent.com/53825204/220610166-d9608b85-1daf-454a-aab4-415e662d6514.png)
+![image-67](https://user-images.githubusercontent.com/53825204/220610166-d9608b85-1daf-454a-aab4-415e662d6514.png)
 
 
 # **Address in BI**
