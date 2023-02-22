@@ -1,8 +1,8 @@
 # **Transformer-NoCorrelation**
 
-![image-72](https://user-images.githubusercontent.com/53825204/220610968-d347655a-2a54-42e5-a21a-04834965f51c.png)
+![image-71](https://user-images.githubusercontent.com/53825204/220610968-d347655a-2a54-42e5-a21a-04834965f51c.png)
 
-![image-73](https://user-images.githubusercontent.com/53825204/220610976-bd087598-bc36-455a-845d-0e4da7d30601.png)
+![image-72](https://user-images.githubusercontent.com/53825204/220610976-bd087598-bc36-455a-845d-0e4da7d30601.png)
 
 
 # **Address in BI**
