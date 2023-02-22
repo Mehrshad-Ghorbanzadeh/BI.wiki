@@ -192,21 +192,32 @@ In this part, you need to insert the names of previous objects, which are create
 4.2 Generate Output object: Analysis > Output
 
 
+![image-277](https://user-images.githubusercontent.com/53825204/220668263-b7c2ac7d-0f06-4f9f-ab92-f0d524f62487.png)
+
+
+![image-278](https://user-images.githubusercontent.com/53825204/220668611-83097b9b-783f-46b3-84a5-6fc877df1a30.png)
+
+
+
 
 4.3 Generate FOTM Analysis object: Analysis > FOTM Analysis
 
+![image-279](https://user-images.githubusercontent.com/53825204/220668666-0fde219b-21a8-431f-832a-b1e18b595594.png)
 
+![image-280](https://user-images.githubusercontent.com/53825204/220668740-b0de43f9-1e66-4e0e-843e-64a25686502c.png)
 
 
 4.4 Run this FOTM Analysis object.
 
 4.5 Show Plot result:
 
+![image-281](https://user-images.githubusercontent.com/53825204/220668797-97779d6e-1b0d-4c36-baa6-e1be98062572.png)
 
 
 
 4.6 Show text result:
 
+![image-282](https://user-images.githubusercontent.com/53825204/220668858-c86098b5-604a-42f4-aa38-f4ab466754e2.png)
 
 
 
@@ -217,21 +228,31 @@ In this part, you need to insert the names of previous objects, which are create
 
 5.2 Generate Random Number Generator object: Analysis > Random Number Gen
 
+![image-283](https://user-images.githubusercontent.com/53825204/220668953-0c661dc3-259d-4920-8fb4-23afc950e51d.png)
 
+![image-284](https://user-images.githubusercontent.com/53825204/220668992-8318c9ae-2e1d-4308-b1a5-56f0d812e911.png)
 
 
 5.3 Generate Accumulator (Failure Probability) object: Analysis > Accumulator
 
+![image-285](https://user-images.githubusercontent.com/53825204/220669061-349f8c0b-e76b-41d6-8a87-1cc93061ca1f.png)
 
+![image-286](https://user-images.githubusercontent.com/53825204/220669123-daafe163-0637-4a35-bbdc-ddf6a12d41f6.png)
 
 
 5.4 Generate Output object: Analysis > Output
 
+![image-287](https://user-images.githubusercontent.com/53825204/220669556-df04c95a-c415-4864-be3c-4f5e12c84bae.png)
+
+![image-288](https://user-images.githubusercontent.com/53825204/220669637-de5df129-58a5-40f3-9968-20ee1f713f27.png)
 
 
 
 5.5 Generate Sampling Analysis object: Analysis > Sampling Analysis
 
+![image-289](https://user-images.githubusercontent.com/53825204/220669702-9e1ece83-cc01-4b3c-865d-b7d9a245dc75.png)
+
+![image-290](https://user-images.githubusercontent.com/53825204/220669782-9eb3b017-b55a-43e2-b540-28b3643230d5.png)
 
 
 
@@ -239,109 +260,70 @@ In this part, you need to insert the names of previous objects, which are create
 
 5.7 Show Plot result:
 
+![image-291](https://user-images.githubusercontent.com/53825204/220669848-13070c47-c9a5-4c1a-9083-4a6c439c2d9e.png)
 
 
 
 5.8 Show text result:
 
+![image-292](https://user-images.githubusercontent.com/53825204/220669908-baccc718-6fcc-43a3-8913-b8632c1bdb56.png)
+
+
+# **6. Prepare for Optimization Analysis**
+
+
+6.1 Generate Output object: Analysis > Output
+
+![image-293](https://user-images.githubusercontent.com/53825204/220670178-f11c2f5f-c1f6-49fc-85d2-7c410ee7ef43.png)
+
+![image-294](https://user-images.githubusercontent.com/53825204/220670218-154877a2-3a3e-4c60-aaa0-d2c2813baddf.png)
 
 
 
-# **6. Prepare for Histogram Sampling Analysis**
-
-
-6.1 Generate Limit State Function object: Define > Limit State Function
-
-Remove “18” from the first limit state function in Eq. (1).
-
-
-
-
-6.2 Generate Random Number Generator object: Analysis > Random Number Gen
-
-
-
-
-6.3 Generate Accumulator (Histogram) object: Analysis > Accumulator
-
-
-
-
-6.4 Generate Output object: Analysis > Output
-
-
-
-
-6.5 Generate Histogram Sampling Analysis object: Analysis > Hist Sampling Analysis
-
-
-
-
-
-6.6 Run this Histogram Sampling Analysis object.
-
-6.7 Show Plot result:
-
-
-
-6.8 Show text result:
-
-
-
-
-6.9 To determine the probability of failure, using the CDF diagram in the plot, the CDF value is read at 18, which is equal to 0.996972. Given that the negative sign was omitted from the limit state function, the value of the probability of failure is now obtained: using Eq. (3).
-
-
-
-
-The reliability index for this failure probability is determined from Eq. (4).
-
-
-
-
-# **7. Prepare for Optimization Analysis**
-
-
-7.1 Generate Output object: Analysis > Output
-
-
-
-
-
-7.2 Generate Optimization Analysis object: Analysis > Optimization
+6.2 Generate Optimization Analysis object: Analysis > Optimization
 
 TRSQP Method
 
+![image-295](https://user-images.githubusercontent.com/53825204/220670352-0a2df051-3a1f-4444-977c-c3d75663abfd.png)
+
+![image-296](https://user-images.githubusercontent.com/53825204/220670404-7fdd233a-32ff-4162-9c1b-92482e01faed.png)
+
+
+SLSQP Method
+
+![image-297](https://user-images.githubusercontent.com/53825204/220670446-51900742-dcd9-410d-b01c-980784972524.png)
+
+![image-298](https://user-images.githubusercontent.com/53825204/220670496-62f837e6-4530-4c1f-b14d-8f7522f67e6d.png)
+
+
+COBYLA Method
+
+![image-299](https://user-images.githubusercontent.com/53825204/220670571-106bb983-a3f9-409b-8ab0-34734469cff2.png)
+
+![image-300](https://user-images.githubusercontent.com/53825204/220670601-e24a2799-8200-42c1-8492-5c6dca120a90.png)
+
+
+
+6.3 Run this Optimization object.
+
+6.4 Show the Plot and Text result of each method:
+
+TRSQP Method
+
+![image-301](https://user-images.githubusercontent.com/53825204/220670674-29d4e842-905b-4684-9437-7170a6756e65.png)
 
 
 
 SLSQP Method
+
+![image-302](https://user-images.githubusercontent.com/53825204/220670731-4f6eecb7-b3f9-434c-a058-8eadf7c8a124.png)
 
 
 
 
 COBYLA Method
 
-
-
-
-
-7.3 Run this Optimization object.
-
-7.4 Show the Plot and Text result of each method:
-
-TRSQP Method
-
-
-
-
-SLSQP Method
-
-
-
-
-
-COBYLA Method
+![image-303](https://user-images.githubusercontent.com/53825204/220670799-1e8216e1-2dd1-4a69-878c-6f1bef88eb48.png)
 
 
 
