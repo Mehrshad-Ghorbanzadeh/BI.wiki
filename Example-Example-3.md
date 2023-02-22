@@ -20,51 +20,51 @@
 
 This example has a linear limit state function in physical space as Eq. (1) [1,2].
 
-![image-228](https://user-images.githubusercontent.com/53825204/220645979-fcd7dd4d-b616-4553-a8b5-2eecf87bcaad.png)
+![image-241](https://user-images.githubusercontent.com/53825204/220645979-fcd7dd4d-b616-4553-a8b5-2eecf87bcaad.png)
 
 
 Table 1 shows the correlation matrix, the number, and the statistical moment of random variables for this example.
 
 
-![image-229](https://user-images.githubusercontent.com/53825204/220646122-af413bfa-f80b-4409-bafb-cf3505f3f391.png)
+![image-242](https://user-images.githubusercontent.com/53825204/220646122-af413bfa-f80b-4409-bafb-cf3505f3f391.png)
 
 
 The probability density function for random variables is in accordance with Eq. (2) and Eq. (3).
 
 
-![image-230](https://user-images.githubusercontent.com/53825204/220646351-6970b8d3-b968-4e7b-95fe-7b953bd61d78.png)
+![image-243](https://user-images.githubusercontent.com/53825204/220646351-6970b8d3-b968-4e7b-95fe-7b953bd61d78.png)
 
 # **1. Steps to prepare this example in BI (before analysis):**
 
 1.1 Generate Random Variable object: Define > Variable > RandomVariable
 
-![image-231](https://user-images.githubusercontent.com/53825204/220646411-98bec07e-0106-45ab-ab14-b880ff61827c.png)
+![image-244](https://user-images.githubusercontent.com/53825204/220646411-98bec07e-0106-45ab-ab14-b880ff61827c.png)
 
-![image-232](https://user-images.githubusercontent.com/53825204/220646434-810169ec-eece-4e57-8449-892b5d711d02.png)
+![image-245](https://user-images.githubusercontent.com/53825204/220646434-810169ec-eece-4e57-8449-892b5d711d02.png)
 
-![image-233](https://user-images.githubusercontent.com/53825204/220646456-e1247bd9-d5aa-4aa1-9119-127223f65da4.png)
+![image-246](https://user-images.githubusercontent.com/53825204/220646456-e1247bd9-d5aa-4aa1-9119-127223f65da4.png)
 
 
-![image-234](https://user-images.githubusercontent.com/53825204/220646480-55770353-b451-4740-9a27-e0b59508af7f.png)
+![image-247](https://user-images.githubusercontent.com/53825204/220646480-55770353-b451-4740-9a27-e0b59508af7f.png)
 
 
 1.2 Generate Correlation Coefficient object: Define > Correlation
 
-![image-235](https://user-images.githubusercontent.com/53825204/220646541-7a87f772-1601-4230-b2d8-424b18f37fde.png)
+![image-248](https://user-images.githubusercontent.com/53825204/220646541-7a87f772-1601-4230-b2d8-424b18f37fde.png)
 
 
-![image-236](https://user-images.githubusercontent.com/53825204/220646579-bee7b27c-786b-4dc8-84f2-3d4db7f7ea8e.png)
+![image-249](https://user-images.githubusercontent.com/53825204/220646579-bee7b27c-786b-4dc8-84f2-3d4db7f7ea8e.png)
 
-![image-237](https://user-images.githubusercontent.com/53825204/220646803-8da3a9e9-d27e-49e7-ba68-77eb5727358c.png)
+![image-250](https://user-images.githubusercontent.com/53825204/220646803-8da3a9e9-d27e-49e7-ba68-77eb5727358c.png)
 
-![image-238](https://user-images.githubusercontent.com/53825204/220646819-767f39f8-398d-4100-b5ab-b8d24b45d49e.png)
+![image-251](https://user-images.githubusercontent.com/53825204/220646819-767f39f8-398d-4100-b5ab-b8d24b45d49e.png)
 
 
 1.3 Generate Limit State Function object: Define > Limit State Function
 
-![image-239](https://user-images.githubusercontent.com/53825204/220646882-bc7f95c1-e0d6-4668-b5f2-d5a54ee591b5.png)
+![image-252](https://user-images.githubusercontent.com/53825204/220646882-bc7f95c1-e0d6-4668-b5f2-d5a54ee591b5.png)
 
-![image-240](https://user-images.githubusercontent.com/53825204/220646893-88d6a897-156c-47a9-b71f-78ecdf91798b.png)
+![image-253](https://user-images.githubusercontent.com/53825204/220646893-88d6a897-156c-47a9-b71f-78ecdf91798b.png)
 
 
 
@@ -73,34 +73,34 @@ The probability density function for random variables is in accordance with Eq. 
 
 2.1 Generate Nataf Transformation object: Analysis > Transformer
 
-![image-241](https://user-images.githubusercontent.com/53825204/220646943-a3956847-d1d2-4b17-b568-3a0cd83fd0f7.png)
+![image-254](https://user-images.githubusercontent.com/53825204/220646943-a3956847-d1d2-4b17-b568-3a0cd83fd0f7.png)
 
 
-![image-242](https://user-images.githubusercontent.com/53825204/220646968-4083fc07-1900-4967-b2fa-cf9ed3cc3cc8.png)
+![image-255](https://user-images.githubusercontent.com/53825204/220646968-4083fc07-1900-4967-b2fa-cf9ed3cc3cc8.png)
 
 
 2.2 Generate Convergence Checker object: Analysis > Convergence Checker
 
-![image-243](https://user-images.githubusercontent.com/53825204/220647007-c9b8c232-3fc7-4ef6-93bb-78c2c1027f0f.png)
+![image-256](https://user-images.githubusercontent.com/53825204/220647007-c9b8c232-3fc7-4ef6-93bb-78c2c1027f0f.png)
 
 
-![image-244](https://user-images.githubusercontent.com/53825204/220647037-8fcc28a9-195d-4907-9a90-d1fbd84ce67b.png)
+![image-257](https://user-images.githubusercontent.com/53825204/220647037-8fcc28a9-195d-4907-9a90-d1fbd84ce67b.png)
 
 
 2.3 Generate Step Direction Searcher object: Analysis > Step Direction Searcher
 
-![image-245](https://user-images.githubusercontent.com/53825204/220647099-bb2ba9b0-5dce-406b-878a-1fd940af89d5.png)
+![image-258](https://user-images.githubusercontent.com/53825204/220647099-bb2ba9b0-5dce-406b-878a-1fd940af89d5.png)
 
 
-![image-246](https://user-images.githubusercontent.com/53825204/220647117-d4ec8288-f187-462b-9d29-97e997ce87af.png)
+![image-259](https://user-images.githubusercontent.com/53825204/220647117-d4ec8288-f187-462b-9d29-97e997ce87af.png)
 
 
 2.4 Generate Merit Checker object: Analysis > Merit Checker
 
-![image-247](https://user-images.githubusercontent.com/53825204/220647161-e69405c5-49ea-4fa2-a7d0-9f537ff38f60.png)
+![image-260](https://user-images.githubusercontent.com/53825204/220647161-e69405c5-49ea-4fa2-a7d0-9f537ff38f60.png)
 
 
-![image-248](https://user-images.githubusercontent.com/53825204/220647178-014dfaa6-587f-41e4-bd31-3f47eb23c4fd.png)
+![image-261](https://user-images.githubusercontent.com/53825204/220647178-014dfaa6-587f-41e4-bd31-3f47eb23c4fd.png)
 
 
 2.5 Generate Step Size Searcher object: Analysis > Step Size Searcher
@@ -108,35 +108,35 @@ The probability density function for random variables is in accordance with Eq. 
 In this part, you need to insert the name of the previous object, which is created in step 2.4.
 
 
-![image-249](https://user-images.githubusercontent.com/53825204/220647256-1972e421-b8ea-4112-80fb-165c7a16b3cc.png)
+![image-262](https://user-images.githubusercontent.com/53825204/220647256-1972e421-b8ea-4112-80fb-165c7a16b3cc.png)
 
-![image-250](https://user-images.githubusercontent.com/53825204/220647276-5fe4f30f-acab-4772-aa2a-7313aea792c5.png)
+![image-263](https://user-images.githubusercontent.com/53825204/220647276-5fe4f30f-acab-4772-aa2a-7313aea792c5.png)
 
 
 2.6 Generate Solver object: Analysis > Solver
 
 In this part, you need to insert the names of previous objects, which are created in steps 2.1, 2.2, 2.3, and 2.5.
 
-![image-251](https://user-images.githubusercontent.com/53825204/220647392-bba144c7-0647-461d-8dbc-d1b6ec185670.png)
+![image-264](https://user-images.githubusercontent.com/53825204/220647392-bba144c7-0647-461d-8dbc-d1b6ec185670.png)
 
 
-![image-252](https://user-images.githubusercontent.com/53825204/220647413-fa2ce364-814e-4459-8f53-32e185987148.png)
+![image-265](https://user-images.githubusercontent.com/53825204/220647413-fa2ce364-814e-4459-8f53-32e185987148.png)
 
 
 
 2.7 Generate Output object: Analysis > Output
 
-![image-253](https://user-images.githubusercontent.com/53825204/220647458-ccc1b416-65b9-426c-b2fa-d53fa5302ebd.png)
+![image-266](https://user-images.githubusercontent.com/53825204/220647458-ccc1b416-65b9-426c-b2fa-d53fa5302ebd.png)
 
 
-![image-254](https://user-images.githubusercontent.com/53825204/220647504-9b3c2843-4a0f-41dd-aecb-a8334946412f.png)
+![image-267](https://user-images.githubusercontent.com/53825204/220647504-9b3c2843-4a0f-41dd-aecb-a8334946412f.png)
 
 
 2.8 Generate FORM Analysis object: Analysis > FORM Analysis
 
-![image-255](https://user-images.githubusercontent.com/53825204/220647550-0598d77b-d5e3-487a-a00e-13e385cbe1b9.png)
+![image-268](https://user-images.githubusercontent.com/53825204/220647550-0598d77b-d5e3-487a-a00e-13e385cbe1b9.png)
 
-![image-256](https://user-images.githubusercontent.com/53825204/220647574-106fbaf1-f135-471c-9810-b5be4331d079.png)
+![image-269](https://user-images.githubusercontent.com/53825204/220647574-106fbaf1-f135-471c-9810-b5be4331d079.png)
 
 
 
@@ -144,13 +144,13 @@ In this part, you need to insert the names of previous objects, which are create
 
 2.10 Show Plot result:
 
-![image-257](https://user-images.githubusercontent.com/53825204/220647623-fe61e1ca-a632-4527-8761-9d34ef63fc7e.png)
+![image-270](https://user-images.githubusercontent.com/53825204/220647623-fe61e1ca-a632-4527-8761-9d34ef63fc7e.png)
 
 
 
 2.11 Show text result:
 
-![image-258](https://user-images.githubusercontent.com/53825204/220647681-9fec97ce-ec1c-410b-bd95-ce23349921a7.png)
+![image-271](https://user-images.githubusercontent.com/53825204/220647681-9fec97ce-ec1c-410b-bd95-ce23349921a7.png)
 
 
 
@@ -161,9 +161,9 @@ In this part, you need to insert the names of previous objects, which are create
 3.2 Generate Output object: Analysis > Output
 
 
-![image-259](https://user-images.githubusercontent.com/53825204/220647794-87d1babc-d09c-44a7-9141-6818506fc2b3.png)
+![image-272](https://user-images.githubusercontent.com/53825204/220647794-87d1babc-d09c-44a7-9141-6818506fc2b3.png)
 
-![image-260](https://user-images.githubusercontent.com/53825204/220647843-236c3102-bfa6-4218-a00f-d7e241dc29ca.png)
+![image-273](https://user-images.githubusercontent.com/53825204/220647843-236c3102-bfa6-4218-a00f-d7e241dc29ca.png)
 
 
 
