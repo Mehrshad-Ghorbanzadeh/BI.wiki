@@ -25,7 +25,7 @@ None
 # **G**
 None
 # **H**
-[Hist Sampling Analysis](https://betaindexsoftware.com/help/hist-sampling-analysis/)
+[Hist Sampling Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Hist-Sampling-Analysis/)
 # **I**
 None
 # **J**
