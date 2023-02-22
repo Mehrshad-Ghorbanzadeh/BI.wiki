@@ -1,8 +1,8 @@
 # **Landa Function**
-![image-17](https://user-images.githubusercontent.com/53825204/220584010-3aeb9e11-59c8-4af7-9e22-9a3f9ecb0209.png)
+![image-6](https://user-images.githubusercontent.com/53825204/220584010-3aeb9e11-59c8-4af7-9e22-9a3f9ecb0209.png)
 
 
-![image-18](https://user-images.githubusercontent.com/53825204/220584020-f22dd976-74e9-4f32-a680-7a7fbf416ee8.png)
+![image-7](https://user-images.githubusercontent.com/53825204/220584020-f22dd976-74e9-4f32-a680-7a7fbf416ee8.png)
 
 
 
