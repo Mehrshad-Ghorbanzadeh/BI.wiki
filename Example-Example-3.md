@@ -169,9 +169,9 @@ In this part, you need to insert the names of previous objects, which are create
 
 3.3 Generate SORM Analysis object: Analysis > SORM Analysis
 
+![image-274](https://user-images.githubusercontent.com/53825204/220667472-345fc041-058c-4b28-bfdd-0d0f5e1860c6.png)
 
-
-
+![image-275](https://user-images.githubusercontent.com/53825204/220667520-565ab6c9-ca31-402f-9a0e-20217e4faa4d.png)
 
 
 3.4 Run this SORM Analysis object.
@@ -180,6 +180,7 @@ In this part, you need to insert the names of previous objects, which are create
 
 3.6 Show text result: (After FORM Analysis results, there is the SORM Analysis result.)
 
+![image-276](https://user-images.githubusercontent.com/53825204/220667569-fd2d0220-45e8-480f-98c7-36ef6ccc3d78.png)
 
 
 
