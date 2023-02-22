@@ -1,8 +1,8 @@
 # **Model-OpenSees**
 
-![image-25](https://user-images.githubusercontent.com/53825204/220589783-79aac86a-4769-4ddf-8996-f971b37b3846.png)
+![image-14](https://user-images.githubusercontent.com/53825204/220589783-79aac86a-4769-4ddf-8996-f971b37b3846.png)
 
-![image-26](https://user-images.githubusercontent.com/53825204/220589793-48b9d06a-edda-4f7d-a3cc-3cb91025190c.png)
+![image-15](https://user-images.githubusercontent.com/53825204/220589793-48b9d06a-edda-4f7d-a3cc-3cb91025190c.png)
 
 
 
