@@ -27,7 +27,7 @@ Solver:
 * Name of a Solver object which is defined before
 
 Curvature-Fitting Method:
-* Select Enable item in combobox to be modified probability of failure based on curvature-fitting method or select the Disable item to do nothing
+* Select Enable item in combobox to be modified the probability of failure based on the curvature-fitting method or select the Disable item to do nothing
 
 Output:
 * Name of an Output object which is defined before and has type FOTMOutput
