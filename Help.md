@@ -61,7 +61,7 @@ None
 
 [Output-PointEstimationOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-PointEstimationOutput/)
 
-[Output-FastIntegrationOutpot](https://betaindexsoftware.com/help/output-fastintegrationoutput/)
+[Output-FastIntegrationOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-FastIntegrationOutput/)
 
 [Output-PoissonOutpot](https://betaindexsoftware.com/help/output-poissonoutput/)
 # P
