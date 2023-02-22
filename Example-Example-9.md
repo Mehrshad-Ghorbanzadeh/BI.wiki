@@ -61,19 +61,27 @@ The probability density function for random variables is in accordance with Eq. 
 2.1 Generate Nataf Transformation object: Analysis > Transformer
 
 
+![image-544](https://user-images.githubusercontent.com/53825204/220721210-8500bd5d-d9c0-47d5-8cc9-d6cf4266816d.png)
 
 
+![image-545](https://user-images.githubusercontent.com/53825204/220721229-df3cbb35-1a35-4872-ac2c-f48ba85c8d3e.png)
 
 
 2.2 Generate Output object: Analysis > Output
 
 
+![image-546](https://user-images.githubusercontent.com/53825204/220722168-df7337fe-3845-4c47-a18d-5cb9a7afbc6b.png)
 
+
+![image-547](https://user-images.githubusercontent.com/53825204/220722577-cb4eb652-1e8e-4d73-916b-80c9256c3025.png)
 
 
 2.3 Generate Point Estimation Analysis object: Analysis > Point Estimation Analysis
 
 
+![image-548](https://user-images.githubusercontent.com/53825204/220721611-3f37c89e-3b30-43bd-9b7e-f60773465cfe.png)
+
+![image-549](https://user-images.githubusercontent.com/53825204/220722485-1bd789b3-0a3f-43c8-902b-c5b738a68c94.png)
 
 
 
@@ -82,6 +90,8 @@ The probability density function for random variables is in accordance with Eq. 
 
 2.5 Show text result:
 
+
+![image-550](https://user-images.githubusercontent.com/53825204/220723644-6af220f9-d5bb-491e-a3c9-5044cf0652b2.png)
 
 
 
