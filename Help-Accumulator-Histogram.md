@@ -1,6 +1,6 @@
 # **Accumulator-Failure Probability**
-
-![Uploading image.png…]()
+![image-2](https://user-images.githubusercontent.com/53825204/220565644-0a5710f1-148b-4e56-8a6e-14e173a68141.png)
+![image-3](https://user-images.githubusercontent.com/53825204/220565704-e53a11c6-63dd-4951-916d-12cf29ebbf74.png)
 
 # **Address in BI**
 
