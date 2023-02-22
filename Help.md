@@ -49,7 +49,7 @@ None
 
 [Output-FORMOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-FORMOutput/)
 
-[Output-SORMOutpot](https://betaindexsoftware.com/help/output-sormoutput/)
+[Output-SORMOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-SORMOutput/)
 
 [Output-SamplingOutpot](https://betaindexsoftware.com/help/output-samplingoutput/)
 
