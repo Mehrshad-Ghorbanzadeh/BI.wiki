@@ -85,7 +85,7 @@ None
 
 [Step Size Searcher-Armijo](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Step-Size-Searcher-Armijo/)
 
-[Step Size Searcher-Fixed](https://betaindexsoftware.com/help/step-size-searcher-fixed/)
+[Step Size Searcher-Fixed](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Step-Size-Searcher-Fixed/)
 # **T**
 [Time Function](https://betaindexsoftware.com/help/time-function/)
 
