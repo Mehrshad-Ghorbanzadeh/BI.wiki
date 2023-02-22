@@ -3,7 +3,7 @@
 
 
 # **A**
-[Accumulator-Failure Probability](https://betaindexsoftware.com/help/accumulator-failure-probability/)
+[Accumulator-Failure Probability](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Accumulator-Failure-Probability/)
 
 [Accumulator-Histogram](https://betaindexsoftware.com/help/accumulator-histogram/)
 # **B**
