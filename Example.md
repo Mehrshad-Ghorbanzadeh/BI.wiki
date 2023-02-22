@@ -1,10 +1,6 @@
 # **Example 1**
 
 
-
-
-
-
 [View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1)   Download
 
 
