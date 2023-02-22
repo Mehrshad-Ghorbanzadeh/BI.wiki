@@ -55,8 +55,8 @@ The probability density function for random variables is in accordance with Eq. 
 
 1.3 Generate Limit State Function object: Define > Limit State Function
 
-![image-115](https://user-images.githubusercontent.com/53825204/220626325-ec737775-5886-4344-bf16-
-097a75c8d621.png)
+![image-115](https://user-images.githubusercontent.com/53825204/220630414-a790d78a-485d-4b51-8713-941d7740bf3b.png)
+
 
 ![image-116](https://user-images.githubusercontent.com/53825204/220626357-cd84d90f-18c2-4e52-a657-43406440ab25.png)
 
