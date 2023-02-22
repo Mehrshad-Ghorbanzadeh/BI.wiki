@@ -18,47 +18,52 @@
 
 [8. References](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-2#8-references)
 
-# **0. Example 1**
+# **0. Example 2**
 
-This example has a linear limit state function in physical space as Eq. (1) [1–4].
+This example has a linear limit state function in physical space as Eq. (1) [1,2].
 
-![image-108](https://user-images.githubusercontent.com/53825204/220625887-5fddef57-04aa-4320-8d27-a3a703584bff.png)
+
+![image-185](https://user-images.githubusercontent.com/53825204/220631999-19108e94-9c92-4c30-8782-472706bf1bb0.png)
 
 
 Table 1 shows the correlation matrix, the number, and the statistical moment of random variables for this example.
 
-![image-109](https://user-images.githubusercontent.com/53825204/220626123-b1664275-1a8d-4338-9e25-5a7282edecd4.png)
+![image-186](https://user-images.githubusercontent.com/53825204/220632095-01ea940a-a0d3-4fe0-a2cf-a51e68c8343d.png)
 
 
 The probability density function for random variables is in accordance with Eq. (2).
 
-![image-110](https://user-images.githubusercontent.com/53825204/220626177-87a07b85-c4f1-4b9a-86a0-d18529d8d856.png)
+![image-187](https://user-images.githubusercontent.com/53825204/220632155-c74f745f-f391-4c43-9ec7-bb3b4870669a.png)
 
 
 # **1. Steps to prepare this example in BI (before analysis):**
 
 1.1 Generate Random Variable object: Define > Variable > RandomVariable
 
-![image-104](https://user-images.githubusercontent.com/53825204/220626201-201fff52-4d03-4dfa-a8f3-65313a7b927f.png)
+![image-188](https://user-images.githubusercontent.com/53825204/220632265-782bb9d5-2faf-4b8a-b63e-0acb2958a492.png)
 
-![image-105](https://user-images.githubusercontent.com/53825204/220626230-cbb0af6a-7319-4e29-8cbc-8830c40d9188.png)
+![image-189](https://user-images.githubusercontent.com/53825204/220632559-5d5d5ac9-b603-413d-82ac-787f8c29cb1a.png)
 
-![image-106](https://user-images.githubusercontent.com/53825204/220626267-3082285d-9826-45ef-8a2e-996ec93488c7.png)
+![image-190](https://user-images.githubusercontent.com/53825204/220632572-12e03ac2-1436-454e-9b6d-ef661b725f9e.
+
+
+![image-191](https://user-images.githubusercontent.com/53825204/220632899-7d4c88c5-eaa4-47a0-acbf-3fe878832813.png)
 
 
 1.2 Generate Correlation Coefficient object: Define > Correlation
 
-![image-113](https://user-images.githubusercontent.com/53825204/220626288-d6863872-0937-4f92-ad02-527c4326808e.png)
+![image-192](https://user-images.githubusercontent.com/53825204/220633008-5146523e-b1b7-48d7-a33f-d1f95ea48f21.png)
 
-![image-114](https://user-images.githubusercontent.com/53825204/220626307-830a01c1-5e0d-4aa2-a345-0acf85617767.png)
+![image-193](https://user-images.githubusercontent.com/53825204/220633026-1141124b-d0c1-40cc-aca9-3ead882b2978.png)
+
+![image-194](https://user-images.githubusercontent.com/53825204/220633043-c7cbd191-ef85-4459-82b9-be21ffa466b2.png)
+
+![image-195](https://user-images.githubusercontent.com/53825204/220633057-24dbc1fa-c76c-4bb1-8c57-2bf7719c75f5.png)
 
 
 1.3 Generate Limit State Function object: Define > Limit State Function
 
-![image-115](https://user-images.githubusercontent.com/53825204/220630414-a790d78a-485d-4b51-8713-941d7740bf3b.png)
 
-
-![image-116](https://user-images.githubusercontent.com/53825204/220626357-cd84d90f-18c2-4e52-a657-43406440ab25.png)
 
 
 # **2. Prepare for FORM Analysis**
