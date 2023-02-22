@@ -65,7 +65,7 @@ None
 
 [Output-PoissonOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-PoissonOutput/)
 # P
-[Point Estimation](https://betaindexsoftware.com/help/point-estimation/)
+[Point Estimation](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Point-Estimation/)
 
 [Poisson Point Estimation](https://betaindexsoftware.com/help/poisson-point-process/)
 # **Q**
