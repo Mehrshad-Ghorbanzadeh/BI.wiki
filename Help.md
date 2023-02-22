@@ -47,7 +47,7 @@ None
 # **O**
 [Optimization](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Optimization/)
 
-[Output-FORMOutpot](https://betaindexsoftware.com/help/output-formoutput/)
+[Output-FORMOutpot](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Output-FORMOutput/)
 
 [Output-SORMOutpot](https://betaindexsoftware.com/help/output-sormoutput/)
 
