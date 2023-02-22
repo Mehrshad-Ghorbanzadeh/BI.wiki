@@ -1,8 +1,8 @@
 # **Point Estimation**
 
-![image-48](https://user-images.githubusercontent.com/53825204/220600981-09f2c94d-6add-44da-8bcc-1adaf028f241.png)
+![image-46](https://user-images.githubusercontent.com/53825204/220600981-09f2c94d-6add-44da-8bcc-1adaf028f241.png)
 
-![image-49](https://user-images.githubusercontent.com/53825204/220601086-9bb1ab9f-3dc6-490b-978e-89d522858576.png)
+![image-47](https://user-images.githubusercontent.com/53825204/220601086-9bb1ab9f-3dc6-490b-978e-89d522858576.png)
 
 
 # **Address in BI**
