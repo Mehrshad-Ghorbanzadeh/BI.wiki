@@ -37,9 +37,9 @@ None
 
 [Limit State Function](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Limit-State-Function/)
 # **M**
-[Merit Checker](https://betaindexsoftware.com/help/merit-checker/)
+[Merit Checker](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Merit-Checker/)
 
-[Model-Ion Cl penetration](https://betaindexsoftware.com/help/model-ion-cl-penetration/)
+[Model-Ion Cl penetration](https://https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Model-Ion-Cl-Penetration/)
 
 [Model-OpenSees](https://betaindexsoftware.com/help/model-opensees/)
 # **N**
