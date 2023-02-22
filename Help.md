@@ -81,7 +81,7 @@ None
 
 [SORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-SORM-Analysis/)
 
-[Step Direction Searcher](https://betaindexsoftware.com/help/step-direction-searcher/)
+[Step Direction Searcher](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Step-Direction-Searcher/)
 
 [Step Size Searcher-Armijo](https://betaindexsoftware.com/help/step-size-searcher-armijo/)
 
