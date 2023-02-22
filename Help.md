@@ -83,7 +83,7 @@ None
 
 [Step Direction Searcher](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Step-Direction-Searcher/)
 
-[Step Size Searcher-Armijo](https://betaindexsoftware.com/help/step-size-searcher-armijo/)
+[Step Size Searcher-Armijo](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Step-Size-Searcher-Armijo/)
 
 [Step Size Searcher-Fixed](https://betaindexsoftware.com/help/step-size-searcher-fixed/)
 # **T**
