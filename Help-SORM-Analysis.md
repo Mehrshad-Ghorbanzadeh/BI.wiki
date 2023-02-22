@@ -1,9 +1,9 @@
 # **SORM Analysis**
 
-![image-60](https://user-images.githubusercontent.com/53825204/220606949-e71cd6ac-be3b-498c-87d3-94abceddbeb3.png)
+![image-58](https://user-images.githubusercontent.com/53825204/220606949-e71cd6ac-be3b-498c-87d3-94abceddbeb3.png)
 
 
-![image-61](https://user-images.githubusercontent.com/53825204/220606681-129e2411-80c0-4e5f-a20e-cbe0382b4e4d.png)
+![image-59](https://user-images.githubusercontent.com/53825204/220606681-129e2411-80c0-4e5f-a20e-cbe0382b4e4d.png)
 
 
 # **Address in BI**
