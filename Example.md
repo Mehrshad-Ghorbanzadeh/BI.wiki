@@ -2,8 +2,7 @@
 
 ![image-304](https://user-images.githubusercontent.com/53825204/220671290-4a1b9dad-4dbf-463f-b5f6-dfbee993a67e.png)
 
-[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1)   
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805562/Example_1.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805562/Example_1.zip)
 
 
 # **Example 2**
