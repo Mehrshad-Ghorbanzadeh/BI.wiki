@@ -63,7 +63,9 @@ The probability density function for random variables is in accordance with Eq. 
 
 1.3 Generate Limit State Function object: Define > Limit State Function
 
+![image-196](https://user-images.githubusercontent.com/53825204/220633414-7790b014-5145-4a8f-a8ab-6cadad1c5e10.png)
 
+![image-197](https://user-images.githubusercontent.com/53825204/220633450-2a850bf8-3b10-4bc0-8bc4-c7aea8587672.png)
 
 
 # **2. Prepare for FORM Analysis**
@@ -71,16 +73,16 @@ The probability density function for random variables is in accordance with Eq. 
 
 2.1 Generate Nataf Transformation object: Analysis > Transformer
 
-![image-117](https://user-images.githubusercontent.com/53825204/220626392-02352ad1-8949-4caf-8b60-f439b0aa7f10.png)
+![image-198](https://user-images.githubusercontent.com/53825204/220633484-101ba22c-829a-462e-ab09-d8264a664c47.png)
 
-![image-118](https://user-images.githubusercontent.com/53825204/220626402-f9796f20-05d2-45a7-8fe2-119e03f1f6ae.png)
+
+![image-199](https://user-images.githubusercontent.com/53825204/220633497-9105b773-8bce-4fa1-b2b3-26c62ad76fb3.png)
 
 
 2.2 Generate Convergence Checker object: Analysis > Convergence Checker
 
-![image-119](https://user-images.githubusercontent.com/53825204/220626417-f77ec385-5acb-4476-87d5-7bddec1c618a.png)
+![image-200](https://user-images.githubusercontent.com/53825204/220633532-1e7db2fc-b124-40df-8ccd-dd317783d94b.png)
 
-![image-120](https://user-images.githubusercontent.com/53825204/220626430-fba4a760-2c14-41ec-b835-a78ff9a3b312.png)
 
 
 2.3 Generate Step Direction Searcher object: Analysis > Step Direction Searcher
