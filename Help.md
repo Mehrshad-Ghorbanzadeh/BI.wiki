@@ -9,7 +9,7 @@
 # **B**
 None
 # **C**
-[Convergence Checker](https://betaindexsoftware.com/help/convergence-checker/)
+[Convergence Checker](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Convergence-Checker/)
 
 [Correlation](https://betaindexsoftware.com/help/correlation/)
 # **D**
