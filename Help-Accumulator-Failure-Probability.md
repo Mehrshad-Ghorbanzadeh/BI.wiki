@@ -14,7 +14,9 @@ Define Menu > Accumulator Action > FailureProbability item in Combobox
 Object Name:
 
 Name of the object in BI
+
 Authorized names are made using the letters of the alphabet and numbers, except the first letter. Use of “_” and space is not allowed.
+
 It is not allowed to use the names in the Pane Accumulator
 
 Maximum Iteration:
