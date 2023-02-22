@@ -1,4 +1,4 @@
-# **FOTM Analysis**
+# **Landa Function**
 ![image-17](https://user-images.githubusercontent.com/53825204/220584010-3aeb9e11-59c8-4af7-9e22-9a3f9ecb0209.png)
 
 
