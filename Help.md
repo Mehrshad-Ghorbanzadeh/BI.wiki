@@ -5,7 +5,7 @@
 # **A**
 [Accumulator-Failure Probability](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Accumulator-Failure-Probability/)
 
-[Accumulator-Histogram](https://betaindexsoftware.com/help/accumulator-histogram/)
+[Accumulator-Histogram](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Help-Accumulator-Histogram/)
 # **B**
 None
 # **C**
