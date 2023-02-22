@@ -4,6 +4,9 @@
 
 [1. Steps to prepare this example in BI (before analysis)](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#1.)
 
+[dd](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1#1-steps-to-prepare-this-example-in-bi-before-analysis)
+
+
 [2. Prepare for FORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#2.)
 
 [3. Prepare for SORM Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-1/#3.)
