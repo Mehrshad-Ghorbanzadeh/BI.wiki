@@ -11,6 +11,8 @@
 Define Menu > Accumulator Action > FailureProbability item in Combobox
 
 ***
+# **Properties**
+***
 Object Name:
 
 * Name of the object in BI
