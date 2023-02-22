@@ -78,8 +78,7 @@
 
 ![image-315](https://user-images.githubusercontent.com/53825204/220672232-5c22a591-e8fe-401a-a858-3b927edbecff.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805633/Example_12.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-12) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805633/Example_12.zip)
 
 
 
