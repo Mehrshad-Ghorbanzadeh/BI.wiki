@@ -157,7 +157,7 @@ In this part, you need to insert names of previous objects, which are created in
 
 ![image-629](https://user-images.githubusercontent.com/53825204/220837994-ebd1a645-71c4-48c3-833b-5a7853cce822.png)
 
-3. Prepare for Optimization Analysis
+# **3. Prepare for Optimization Analysis**
 
 3.1 Generate Output object: Analysis > Output
 
