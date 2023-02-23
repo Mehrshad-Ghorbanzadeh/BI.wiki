@@ -256,7 +256,7 @@ COBYLA Method
 
 3.3 Run this Optimization object.
 
-3.4 Show Plot and Text result of each method:
+3.4 Show the Plot and Text result of each method:
 
 
 TRSQP Method
