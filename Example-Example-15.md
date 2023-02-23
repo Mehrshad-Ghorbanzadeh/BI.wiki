@@ -144,9 +144,7 @@ In this part, you need to insert names of previous objects, which are created in
 
 
 
-2.8 Generate FORM Analysis object: Analysis > FORM Analysis
-
-
+2.8 Generate FORM Analysis object: Analysis > FORM Analysis 
 
 
 
