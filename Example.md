@@ -85,8 +85,7 @@
 # **Example 13**
 ![image-316](https://user-images.githubusercontent.com/53825204/220672310-cf56062e-0468-4152-9d99-ab7b719d136b.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805637/Example_13.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-13) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805637/Example_13.zip)
 
 
 # **Example 14**
