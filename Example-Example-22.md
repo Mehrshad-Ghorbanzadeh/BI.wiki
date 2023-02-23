@@ -76,7 +76,7 @@ In this part, you need to insert the names of previous objects, which are create
 
 
 
-# **2. Prepare for FORM Analysis**
+# **2. Prepare for Fast Integration Analysis**
 
 
 2.1 Generate Output object: Analysis > Output
