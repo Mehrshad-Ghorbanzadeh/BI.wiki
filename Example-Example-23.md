@@ -220,16 +220,20 @@ In this part, you need to insert the names of previous objects, which are create
 2.2 Generate Fast Integration Analysis object: Analysis > Fast Integration
 
 
+![image-990](https://user-images.githubusercontent.com/53825204/220927490-260c85c2-ffd4-4702-bf83-24a0b207ab96.png)
 
 
 
+![image-991](https://user-images.githubusercontent.com/53825204/220927537-d01873f0-de7b-4ab3-bf10-a11497401203.png)
 
 
 
 2.3 Show the Plot and Text result of each method:
 
 
+![image-992](https://user-images.githubusercontent.com/53825204/220927587-3bfdfb8d-50a8-4ee8-ba77-4d349aaeb215.png)
 
+![image-993](https://user-images.githubusercontent.com/53825204/220927663-15287f64-bb67-474a-bec5-90b2b835aa02.png)
 
 
 
@@ -237,18 +241,39 @@ In this part, you need to insert the names of previous objects, which are create
 
 3.1 Generate Output object: Analysis > Output
 
+![image-994](https://user-images.githubusercontent.com/53825204/220927757-371b38db-9109-464d-8d2b-629c90083924.png)
+
+![image-995](https://user-images.githubusercontent.com/53825204/220927775-bb3c8a6c-1483-4d20-ab2f-87ea4e9ef038.png)
+
 
 
 3.2 Generate Random Number Generator object: Analysis > Random Number Gen
 
 
+![image-996](https://user-images.githubusercontent.com/53825204/220927860-d4dd7a2c-6fbc-4920-87bd-32480cdf477f.png)
+
+
+
+![image-997](https://user-images.githubusercontent.com/53825204/220927879-ac213393-7e1b-45b4-92d0-4ed3497f02a8.png)
+
 
 
 3.3 Generate Accumulator (Failure Probability) object: Analysis > Accumulator
 
+![image-998](https://user-images.githubusercontent.com/53825204/220927940-1ab434e1-5fc9-49be-9f47-ada2b3daf7d2.png)
+
+
+![image-999](https://user-images.githubusercontent.com/53825204/220927948-77d2b2d9-8d53-4009-a4fb-246ae4af9a4c.png)
+
 
 
 3.4 Generate Output object: Analysis > Poisson Point Process
+
+![image-1000](https://user-images.githubusercontent.com/53825204/220927993-103adb12-10a0-44be-9051-426a0f49edd9.png)
+
+
+
+![image-1001](https://user-images.githubusercontent.com/53825204/220928006-69afbe5c-7026-4951-b122-0d58234109df.png)
 
 
 
@@ -256,8 +281,10 @@ In this part, you need to insert the names of previous objects, which are create
 3.5 Show the Plot and Text result of each method:
 
 
+![image-1002](https://user-images.githubusercontent.com/53825204/220928248-6e2ba3d9-db30-40c5-b279-d67a6f3d5893.png)
 
 
+![image-1003](https://user-images.githubusercontent.com/53825204/220928284-90ad1fe6-2dd9-4e05-bcf1-d8648200c429.png)
 
 
 
