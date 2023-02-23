@@ -8,7 +8,7 @@
 
 [3. Prepare for Optimization Analysis](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-14#3-Prepare-for-OptimizationAnalysis)
 
-[4. References](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-14#3-references)
+[4. References](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-14#4-references)
 
 # **0. Example 14**
 
