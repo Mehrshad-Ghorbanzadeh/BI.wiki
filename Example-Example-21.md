@@ -151,12 +151,22 @@ In this part, you need to insert the names of previous objects, which are create
 2.7 Generate Output object: Analysis > Output
 
 
+![image-891](https://user-images.githubusercontent.com/53825204/220905146-2edffb30-85f3-43b6-a4be-bc281bb8d86f.png)
 
 
+![image-892](https://user-images.githubusercontent.com/53825204/220905221-31062545-88db-45e5-b3eb-e2c0b5607852.png)
 
 
 
 2.8 Generate FORM Analysis object: Analysis > FORM Analysis 
+
+
+![image-893](https://user-images.githubusercontent.com/53825204/220905250-82c90518-d375-46ac-9f46-8f7be63c1cd5.png)
+
+
+
+![image-894](https://user-images.githubusercontent.com/53825204/220905267-4f200db6-c38c-4d05-bea6-893c152bed70.png)
+
 
 
 
@@ -168,9 +178,14 @@ In this part, you need to insert the names of previous objects, which are create
 
 
 
+![image-895](https://user-images.githubusercontent.com/53825204/220905315-5d0da6c8-8704-49fb-bb96-791c0d56bcf0.png)
+
+
+
 
 2.11 Show text result:
 
+![image-896](https://user-images.githubusercontent.com/53825204/220905334-625af304-8438-454e-b6a5-83ef79bc492f.png)
 
 
 
@@ -179,6 +194,11 @@ In this part, you need to insert the names of previous objects, which are create
 3.1 Generate Output object: Analysis > Output
 
 
+![image-897](https://user-images.githubusercontent.com/53825204/220905383-331a2548-8df2-4490-b27d-18390c74b3ac.png)
+
+
+
+![image-898](https://user-images.githubusercontent.com/53825204/220905402-8ffb3c72-0912-47b2-b8d6-053a657ce818.png)
 
 
 
@@ -189,14 +209,30 @@ In this part, you need to insert the names of previous objects, which are create
 TRSQP Method
 
 
+![image-899](https://user-images.githubusercontent.com/53825204/220905443-97ee3051-598b-4a43-9228-5e5e404bf738.png)
+
+
+
+![image-900](https://user-images.githubusercontent.com/53825204/220905462-66b02e0c-af3c-4a36-9d27-213aaecd004a.png)
+
+
 
 
 SLSQP Method
 
+![image-901](https://user-images.githubusercontent.com/53825204/220905503-15cd84fe-9090-4a2b-8485-c2987c2c413b.png)
+
+
+![image-902](https://user-images.githubusercontent.com/53825204/220905526-ac0590aa-6bf8-47c9-9d51-6ebee86f8094.png)
 
 
 
 COBYLA Method
+
+![image-903](https://user-images.githubusercontent.com/53825204/220905570-025d1678-c0e8-4066-a62d-8708bbecb79a.png)
+
+![image-904](https://user-images.githubusercontent.com/53825204/220905579-46a2ad88-9ec9-44aa-9ef6-086518c74274.png)
+
 
 
 
@@ -208,11 +244,21 @@ COBYLA Method
 
 TRSQP Method
 
+![image-905](https://user-images.githubusercontent.com/53825204/220905613-8f4b1c3a-9280-40b0-bd04-7c1d2b4ac124.png)
+
+
+
+![image-906](https://user-images.githubusercontent.com/53825204/220905634-9d399f2f-acac-47fe-acf0-cf656e9cfb61.png)
 
 
 
 SLSQP Method
 
+
+![image-907](https://user-images.githubusercontent.com/53825204/220905705-2f004fc8-6dd0-4ce3-ab8a-14361737db9a.png)
+
+
+![image-908](https://user-images.githubusercontent.com/53825204/220905718-f0fde288-826e-4d65-a754-58690d0ae6d5.png)
 
 
 
@@ -220,8 +266,10 @@ SLSQP Method
 COBYLA Method
 
 
+![image-909](https://user-images.githubusercontent.com/53825204/220905769-02cefbf0-35b9-4278-a393-be08cf12d1e1.png)
 
 
+![image-910](https://user-images.githubusercontent.com/53825204/220905785-f1c915a1-65cf-4758-a198-90fc6d198903.png)
 
 
 
