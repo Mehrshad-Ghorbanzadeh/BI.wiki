@@ -163,11 +163,10 @@ The probability density function for random variables is in accordance with Eq. 
 
 2.4 Generate Merit Checker object: Analysis > Merit Checker
 
-![image-793](https://user-images.githubusercontent.com/53825204/220872298-774cf8e8-ea63-4bb6-a212-4b1d458e4872.png)
 
+![image-793](https://user-images.githubusercontent.com/53825204/220890139-6784524e-2da3-46db-bae0-a48f024b4138.png)
 
-
-
+![image-794](https://user-images.githubusercontent.com/53825204/220890169-0b562ba6-74d9-453d-b6b2-c4fb96cdf86a.png)
 
 
 
@@ -175,6 +174,10 @@ The probability density function for random variables is in accordance with Eq. 
 
 In this part, you need to insert the name of the previous object, which is created in step 2.4.
 
+![image-795](https://user-images.githubusercontent.com/53825204/220890389-1c9f4250-3404-42a9-a64f-266ce6ad7af9.png)
+
+
+![image-796](https://user-images.githubusercontent.com/53825204/220890413-c9fb1bfc-19a1-4ff5-a52f-a1405cd88160.png)
 
 
 
@@ -182,13 +185,18 @@ In this part, you need to insert the name of the previous object, which is creat
 
 In this part, you need to insert the names of previous objects, which are created in steps 2.1, 2.2, 2.3, and 2.5.
 
+![image-797](https://user-images.githubusercontent.com/53825204/220890437-7d2480b2-208d-45c0-9292-14ba96f3c115.png)
 
+![image-798](https://user-images.githubusercontent.com/53825204/220890443-4e2ab9ab-5697-4a47-800e-5924262f37ed.png)
 
 
 
 2.7 Generate Output object: Analysis > Output
 
+![image-799](https://user-images.githubusercontent.com/53825204/220890501-c2f9078d-64de-450d-8166-075db6864f38.png)
 
+
+![image-800](https://user-images.githubusercontent.com/53825204/220890523-6010a796-65c9-4d62-9f2c-b09cba97b62d.png)
 
 
 
@@ -196,6 +204,10 @@ In this part, you need to insert the names of previous objects, which are create
 2.8 Generate FORM Analysis object: Analysis > FORM Analysis 
 
 
+![image-801](https://user-images.githubusercontent.com/53825204/220890578-f1ca2e44-d757-4f8e-96b4-dfdcfe7817ed.png)
+
+
+![image-802](https://user-images.githubusercontent.com/53825204/220890588-83815fa6-9eff-425c-87e8-9cfb1b3515af.png)
 
 
 2.9 Run this FORM Analysis object.
@@ -204,9 +216,18 @@ In this part, you need to insert the names of previous objects, which are create
 2.10 Show Plot result:
 
 
+![image-803](https://user-images.githubusercontent.com/53825204/220890651-c6b5256f-a2a2-47e7-90d7-70903c6db355.png)
+
+
+
+
 
 
 2.11 Show text result:
+
+
+![image-804](https://user-images.githubusercontent.com/53825204/220890700-3c9be60d-1eac-4122-aacd-1790e5b24bc6.png)
+
 
 
 
@@ -215,8 +236,10 @@ In this part, you need to insert the names of previous objects, which are create
 
 3.1 Generate Output object: Analysis > Output
 
+![image-805](https://user-images.githubusercontent.com/53825204/220890725-37d33991-60fe-4145-a86c-166a081f2598.png)
 
 
+![image-806](https://user-images.githubusercontent.com/53825204/220890736-faf742b8-2d41-4b20-b98d-f4a0d9230dd9.png)
 
 
 
@@ -225,15 +248,35 @@ In this part, you need to insert the names of previous objects, which are create
 
 TRSQP Method
 
+![image-807](https://user-images.githubusercontent.com/53825204/220890797-4d2e8da1-4748-4c49-a7da-a0657819ba54.png)
+
+
+![image-808](https://user-images.githubusercontent.com/53825204/220890827-398be8c7-49fd-4806-a6e2-5bab136c5a19.png)
+
+
 
 
 
 SLSQP Method
 
 
+![image-809](https://user-images.githubusercontent.com/53825204/220890867-e2464469-53b7-424b-bf33-40ae9011b624.png)
+
+
+![image-810](https://user-images.githubusercontent.com/53825204/220890879-9fff1723-df34-42e7-9ed6-7316e50d08da.png)
+
+
+
 
 
 COBYLA Method
+
+
+![image-811](https://user-images.githubusercontent.com/53825204/220890921-d8bbb0be-6a6f-4e99-b3c1-70368aa38f8f.png)
+
+
+
+![image-812](https://user-images.githubusercontent.com/53825204/220890927-b69eaaff-0b06-4f37-b572-156d6971e4a2.png)
 
 
 
@@ -245,20 +288,32 @@ COBYLA Method
 
 TRSQP Method
 
+![image-813](https://user-images.githubusercontent.com/53825204/220890973-fc186c7e-d3e4-496d-a024-6a7835db196f.png)
+
+![image-814](https://user-images.githubusercontent.com/53825204/220890981-d6bcf15b-5745-4bf2-95af-31185aa5dd9b.png)
+
+
+
 
 
 
 SLSQP Method
 
+![image-815](https://user-images.githubusercontent.com/53825204/220891030-4fb34358-f74e-4551-a8ec-3fe32cf0fbda.png)
+
+
+
+![image-816](https://user-images.githubusercontent.com/53825204/220891041-47ab44f3-8467-40ff-b805-8a3940a91ad5.png)
 
 
 
 
 COBYLA Method
 
+![image-817](https://user-images.githubusercontent.com/53825204/220891078-1e8cd4ff-caf5-48f1-81c2-d6c0dd0db7a8.png)
 
 
-
+![image-818](https://user-images.githubusercontent.com/53825204/220891118-f930f8f8-5ade-45b0-9807-c8f066ccc01c.png)
 
 
 
