@@ -15,10 +15,14 @@
 This example has a linear limit state function in physical space as Eq. (1) [1].
 
 
+![image-867](https://user-images.githubusercontent.com/53825204/220892970-c3f740eb-0513-424c-aa08-d2873c7689c9.png)
 
 
 
 Table 1 shows the correlation matrix, the number, and the statistical moment of random variables for this example.
+
+
+![image-868](https://user-images.githubusercontent.com/53825204/220893000-2bae93c8-2931-4a7e-83bf-ab73acc5d1c6.png)
 
 
 
@@ -26,6 +30,7 @@ Table 1 shows the correlation matrix, the number, and the statistical moment of 
 The probability density function for random variables is in accordance with Eq. (2).
 
 
+![image-869](https://user-images.githubusercontent.com/53825204/220893035-bc94cd16-d4b0-46fe-bbe0-1aec67a16906.png)
 
 
 
@@ -38,7 +43,23 @@ The probability density function for random variables is in accordance with Eq. 
 1.1 Generate Random Variable object: Define > Variable > RandomVariable
 
 
+![image-870](https://user-images.githubusercontent.com/53825204/220893072-6c347fdb-336d-4800-b58d-755370a1c8ac.png)
 
+
+![image-871](https://user-images.githubusercontent.com/53825204/220893080-6f80f014-a873-4309-a1bd-6c7cbc781b88.png)
+
+![image-872](https://user-images.githubusercontent.com/53825204/220893095-eb48f91f-cc28-402a-8193-428fcfbc7f7f.png)
+
+![image-873](https://user-images.githubusercontent.com/53825204/220893108-ace6291d-7a34-461e-a063-30970e13c05e.png)
+
+![image-874](https://user-images.githubusercontent.com/53825204/220893124-96a66f04-0702-4653-b21c-c466f098f80f.png)
+
+
+![image-875](https://user-images.githubusercontent.com/53825204/220893132-be987184-8154-43fd-afb3-9a7626c0941a.png)
+
+
+
+![image-876](https://user-images.githubusercontent.com/53825204/220893150-f636251c-e8da-4218-b152-0cb57f432d50.png)
 
 
 
@@ -46,8 +67,10 @@ The probability density function for random variables is in accordance with Eq. 
 
 
 
+![image-877](https://user-images.githubusercontent.com/53825204/220893236-5611a99f-9f46-4218-aec5-f17f9365b3dc.png)
 
 
+![image-878](https://user-images.githubusercontent.com/53825204/220893246-bd5ad778-ca68-43dc-bcae-1f276a5bc488.png)
 
 
 
@@ -57,21 +80,44 @@ The probability density function for random variables is in accordance with Eq. 
 2.1 Generate Nataf Transformation object: Analysis > Transformer
 
 
+![image-879](https://user-images.githubusercontent.com/53825204/220893277-c1109e22-f569-4dc6-9126-8fdfb3569655.png)
+
+
+![image-880](https://user-images.githubusercontent.com/53825204/220893292-be3432f6-bac1-4f10-9cc0-4a9e4df5fa7b.png)
 
 
 
 
 2.2 Generate Convergence Checker object: Analysis > Convergence Checker
 
+![image-881](https://user-images.githubusercontent.com/53825204/220893353-5575f7f3-63ba-4367-b399-0179ea248b78.png)
+
+
+
+
+![image-882](https://user-images.githubusercontent.com/53825204/220893370-9bb9cad0-3f66-4670-a69a-4eb13b32eec2.png)
 
 
 
 2.3 Generate Step Direction Searcher object: Analysis > Step Direction Searcher
 
+![image-883](https://user-images.githubusercontent.com/53825204/220893419-a7cc73b5-5f68-4b21-aff8-1f12e41e130e.png)
+
+
+
+![image-884](https://user-images.githubusercontent.com/53825204/220893451-ce009fe4-6868-4c7a-a7c5-68aa179581b7.png)
+
 
 
 
 2.4 Generate Merit Checker object: Analysis > Merit Checker
+
+
+![image-885](https://user-images.githubusercontent.com/53825204/220893506-d3039a14-11c8-44ce-9aaa-13578da4f0ec.png)
+
+
+
+![image-886](https://user-images.githubusercontent.com/53825204/220893526-30a39fe8-7c44-4e72-8c6e-337fba6ed8c3.png)
 
 
 
@@ -81,17 +127,29 @@ The probability density function for random variables is in accordance with Eq. 
 In this part, you need to insert the name of the previous object, which is created in step 2.4.
 
 
+![image-887](https://user-images.githubusercontent.com/53825204/220893588-e070bfe7-5a9d-4950-8a59-f4bd58b4439d.png)
+
+
+
+![image-888](https://user-images.githubusercontent.com/53825204/220893607-35ac8dea-2009-4a59-9cd7-a7a850a465b9.png)
+
+
 
 
 2.6 Generate Solver object: Analysis > Solver
 
 In this part, you need to insert the names of previous objects, which are created in steps 2.1, 2.2, 2.3, and 2.5.
 
+![image-889](https://user-images.githubusercontent.com/53825204/220893751-74439710-7adf-42d9-9ed6-a1275d1d196d.png)
+
+
+![image-890](https://user-images.githubusercontent.com/53825204/220893763-6fba1d10-65ce-47dd-9993-394b2c3bf4bd.png)
 
 
 
 
 2.7 Generate Output object: Analysis > Output
+
 
 
 
