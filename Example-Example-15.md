@@ -115,7 +115,7 @@ The probability density function for random variables is in accordance with Eq. 
 
 2.5 Generate Step Size Searcher object: Analysis > Step Size Searcher
 
-In this part, you need to insert name of previous object, which is created in steps 2.4.
+In this part, you need to insert the name of the previous object, which is created in step 2.4.
 
 
 ![image-664](https://user-images.githubusercontent.com/53825204/220839756-c2c05e52-7abf-4c4e-b781-78b4618a9aad.png)
@@ -126,7 +126,7 @@ In this part, you need to insert name of previous object, which is created in st
 
 2.6 Generate Solver object: Analysis > Solver
 
-In this part, you need to insert names of previous objects, which are created in steps 2.1, 2.2, 2.3, and 2.5.
+In this part, you need to insert the names of previous objects, which are created in steps 2.1, 2.2, 2.3, and 2.5.
 
 
 ![image-666](https://user-images.githubusercontent.com/53825204/220839795-07892fa3-d05e-4f56-b9dc-a569ecc0cf32.png)
@@ -148,17 +148,25 @@ In this part, you need to insert names of previous objects, which are created in
 
 
 
+![image-670](https://user-images.githubusercontent.com/53825204/220852198-a1d9d0dc-78c1-4a62-867e-ae473d569b1b.png)
+
+
+![image-671](https://user-images.githubusercontent.com/53825204/220852079-63e71d35-b762-4ccb-a8e7-087f200a80ce.png)
+
+
 
 2.9 Run this FORM Analysis object.
 
 
 2.10 Show Plot result:
 
+![image-672](https://user-images.githubusercontent.com/53825204/220852394-52bec077-df04-4137-8d68-c984c468f3cd.png)
 
 
 
 2.11 Show text result:
 
+![image-673](https://user-images.githubusercontent.com/53825204/220852424-4ded306e-a0a8-4a79-b46d-6770ab9cc224.png)
 
 
 
@@ -167,7 +175,11 @@ In this part, you need to insert names of previous objects, which are created in
 3.1 Generate Output object: Analysis > Output
 
 
+![image-674](https://user-images.githubusercontent.com/53825204/220852450-14d65e5d-8deb-4277-9c22-1b6df59ef188.png)
 
+
+
+![image-675](https://user-images.githubusercontent.com/53825204/220852471-bcc63a24-8844-4bc5-816c-e07ad1c4d832.png)
 
 
 
@@ -177,39 +189,68 @@ In this part, you need to insert names of previous objects, which are created in
 TRSQP Method
 
 
+![image-676](https://user-images.githubusercontent.com/53825204/220852553-b58d5f36-0a54-4912-97a6-ccc89e31f14a.png)
+
+
+![image-677](https://user-images.githubusercontent.com/53825204/220852567-840690c7-9acc-4e86-8bcc-0a92db2d6f8d.png)
 
 
 SLSQP Method
 
 
+![image-678(https://user-images.githubusercontent.com/53825204/220852602-482bf486-dd32-40cc-a082-d440fafc3914.png)
+
+
+![image-679](https://user-images.githubusercontent.com/53825204/220852626-4d9e0117-ffd7-4910-9f04-55cbef71a82a.png)
+
+
 
 
 COBYLA Method
+
+![image-680](https://user-images.githubusercontent.com/53825204/220852669-94dc7caa-ff9b-4831-aa48-79acd563b7cc.png)
+
+
+
+
+![image-681](https://user-images.githubusercontent.com/53825204/220852677-509920de-e9df-4595-a376-d20546b71ee8.png)
+
 
 
 
 
 3.3 Run this Optimization object.
 
-3.4 Show Plot and Text result of each method:
+3.4 Show the Plot and Text result of each method:
 
 
 TRSQP Method
 
 
+![image-682](https://user-images.githubusercontent.com/53825204/220852714-c1b3b9e3-62f5-46a7-8d80-878d0d2b1c25.png)
+
+
+
+
+![image-683](https://user-images.githubusercontent.com/53825204/220852736-b55a1b0e-4a22-4377-bf21-3b9e889d3c2e.png)
+
 
 
 SLSQP Method
 
+![image-684](https://user-images.githubusercontent.com/53825204/220852762-90dd96fc-f37f-4668-a150-975f7913bf8f.png)
 
 
+![image-685](https://user-images.githubusercontent.com/53825204/220852775-d3fcbefc-f543-4a21-9864-f5e86ddae05d.png)
 
 
 COBYLA Method
 
 
+![image-686](https://user-images.githubusercontent.com/53825204/220852801-e770f213-9743-4fb8-86c6-4c7909824e58.png)
 
 
+![image-687](https://user-images.githubusercontent.com/53825204/220852813-89016db1-2adf-4790-a09c-a9a82061e323.png)
 
 
 
