@@ -225,14 +225,17 @@ In this part, you need to insert the names of previous objects, which are create
 2.11 Show text result:
 
 
+![image-666](https://user-images.githubusercontent.com/53825204/220868258-1edea6fa-6b66-4375-80ac-7b7a25872de0.png)
 
 
 # **3. Prepare for Optimization Analysis**
 
 3.1 Generate Output object: Analysis > Output
 
+![image-667](https://user-images.githubusercontent.com/53825204/220868298-86b81e9a-1ba1-43db-8e69-bf3bc06bd16a.png)
 
 
+![image-668](https://user-images.githubusercontent.com/53825204/220868311-6f61e29a-375e-4b5a-8897-3a5ae6534273.png)
 
 
 
@@ -241,17 +244,23 @@ In this part, you need to insert the names of previous objects, which are create
 
 TRSQP Method
 
+![image-669](https://user-images.githubusercontent.com/53825204/220868352-0364bf61-283f-4f08-9add-b3ad7c916ce1.png)
 
+![image-670](https://user-images.githubusercontent.com/53825204/220868371-1a854c29-23fe-4729-8eb4-bc54b98fa242.png)
 
 
 SLSQP Method
 
+![image-671](https://user-images.githubusercontent.com/53825204/220868473-b309c48a-2a4a-4cdd-9437-b325892db640.png)
 
+![image-672](https://user-images.githubusercontent.com/53825204/220868505-c7eb0923-fd2e-495b-ae76-ccd087c6842e.png)
 
 
 COBYLA Method
 
+![image-673](https://user-images.githubusercontent.com/53825204/220868523-918700e6-1010-4952-a4b6-8c37e540caff.png)
 
+![image-674](https://user-images.githubusercontent.com/53825204/220868542-d59035d6-6f88-41df-ac02-9080afee928a.png)
 
 
 3.3 Run this Optimization object.
@@ -261,19 +270,30 @@ COBYLA Method
 
 TRSQP Method
 
+![image-675](https://user-images.githubusercontent.com/53825204/220868559-f311c1d8-0c7f-4d5b-bb2e-50b573ecd876.png)
+
+![image-676](https://user-images.githubusercontent.com/53825204/220868606-386f989a-2780-49c3-b025-76504772a253.png)
+
 
 
 
 SLSQP Method
 
 
+![image-677](https://user-images.githubusercontent.com/53825204/220868655-ca07ecc5-71bd-47c1-875f-79c99b3ff19d.png)
+
+
+
+![image-678](https://user-images.githubusercontent.com/53825204/220868694-bb14d0d6-ae93-4854-883d-2b7f165c3d2d.png)
 
 
 
 COBYLA Method
 
 
+![image-679](https://user-images.githubusercontent.com/53825204/220868741-cdd8a5aa-a80b-465b-b70d-8c9b22189a63.png)
 
+![image-680](https://user-images.githubusercontent.com/53825204/220868801-9c0b7f0b-2733-4f16-87c8-d72bbc912473.png)
 
 
 
