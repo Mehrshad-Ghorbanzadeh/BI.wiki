@@ -90,14 +90,14 @@ The probability density function for random variables is in accordance with Eq. 
 
 2.5 Generate Step Size Searcher object: Analysis > Step Size Searcher
 
-In this part, you need to insert name of previous object, which is created in steps 2.4.
+In this part, you need to insert the name of the previous object, which is created in step 2.4.
 
 
 
 
 2.6 Generate Solver object: Analysis > Solver
 
-In this part, you need to insert names of previous objects, which are created in steps 2.1, 2.2, 2.3, and 2.5.
+In this part, you need to insert the names of previous objects, which are created in steps 2.1, 2.2, 2.3, and 2.5.
 
 
 
