@@ -104,62 +104,53 @@
 # **Example 16**
 ![image-319](https://user-images.githubusercontent.com/53825204/220672528-a4175936-344c-4706-b899-01bc7481ae2f.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805657/Example_16.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-16) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805657/Example_16.zip)
 
 
 # **Example 17**
 ![image-320](https://user-images.githubusercontent.com/53825204/220672605-893d34ea-b670-4e36-b485-dd7b95748eed.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805662/Example_17.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-17) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805662/Example_17.zip)
 
 
 # **Example 18**
 ![image-321](https://user-images.githubusercontent.com/53825204/220672661-e9908ecd-2f46-4260-977f-fd2a022e328b.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805667/Example_18.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-18) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805667/Example_18.zip)
 
 
 # **Example 19**
 ![image-322](https://user-images.githubusercontent.com/53825204/220672724-1833ee65-c2db-4814-8f8a-0b04bde5d34f.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805678/Example_19.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-19) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805678/Example_19.zip)
 
 
 # **Example 20**
 ![image-323](https://user-images.githubusercontent.com/53825204/220672775-32a4d8af-9997-4267-a71b-c52d08a41d13.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805682/Example_20.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-20) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805682/Example_20.zip)
 
 
 # **Example 21**
 
 ![image-324](https://user-images.githubusercontent.com/53825204/220672821-c795c618-5450-4773-b01b-892fe18491bb.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805694/Example_21.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-21) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805694/Example_21.zip)
 
 
 # **Example 22**
 ![image-325](https://user-images.githubusercontent.com/53825204/220672887-a3f84044-0f76-4377-8ceb-71bdfec75745.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805704/Example_22.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-22) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805704/Example_22.zip)
 
 
 # **Example 23**
 ![image-326](https://user-images.githubusercontent.com/53825204/220672925-165ad090-a724-45a2-a632-27cd49d6d1a5.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805708/Example_23.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-23) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805708/Example_23.zip)
 
 
 # **Example 24**
 ![image-327](https://user-images.githubusercontent.com/53825204/220672970-0d6edf45-55b6-4180-a5dd-160f26d38a6e.png)
 
-
-[Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805711/Example_24.zip)
+[View](https://github.com/Mehrshad-Ghorbanzadeh/BI/wiki/Example-Example-24) [Download](https://github.com/Mehrshad-Ghorbanzadeh/BI/files/10805711/Example_24.zip)
