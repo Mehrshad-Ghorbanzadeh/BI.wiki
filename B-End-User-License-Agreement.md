@@ -10,11 +10,11 @@ The BI that you are about to access is a reliability analysis tool created by Me
 
 2. You admit to citing this software in any type of dissemination in which this software is used for any purpose, including, but not limited to, in print or online publication in the form of journal papers, conference proceedings, reports, theses, and dissertations, presentations, posters, courses, and workshops, using the following references:
 
-a. 
+      a. 
 
-b. 
+      b. 
 
-c. 
+      c. 
 
 3. In no event shall the owners and developers of the software, be liable to any party for direct, indirect, special, incidental, or consequential damages, including lost profits, loss of data, business interruption, or any other commercial damages or losses arising out of the use of the software and its documentation, even if owners and developers of the software have been advised of the possibility of such damage.
 
