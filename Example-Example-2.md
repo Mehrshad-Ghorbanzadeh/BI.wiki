@@ -44,7 +44,7 @@ The probability density function for random variables is in accordance with Eq. 
 
 ![image-168](https://user-images.githubusercontent.com/53825204/220632559-5d5d5ac9-b603-413d-82ac-787f8c29cb1a.png)
 
-![image-169](https://user-images.githubusercontent.com/53825204/220632572-12e03ac2-1436-454e-9b6d-ef661b725f9e.
+![image](https://github.com/Mehrshad-Ghorbanzadeh/BI/assets/53825204/593869a3-9092-47d9-bafb-ed2e268f5550)
 
 
 ![image-170](https://user-images.githubusercontent.com/53825204/220632899-7d4c88c5-eaa4-47a0-acbf-3fe878832813.png)
