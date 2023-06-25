@@ -20,7 +20,7 @@
 
 # **0. Example 2**
 
-This example has a linear limit state function in physical space as Eq. (1) [1,2].
+This example has a nonlinear limit state function in physical space as Eq. (1) [1,2].
 
 
 ![image-164](https://user-images.githubusercontent.com/53825204/220631999-19108e94-9c92-4c30-8782-472706bf1bb0.png)
@@ -28,7 +28,8 @@ This example has a linear limit state function in physical space as Eq. (1) [1,2
 
 Table 1 shows the correlation matrix, the number, and the statistical moment of random variables for this example.
 
-![image-165](https://user-images.githubusercontent.com/53825204/220632095-01ea940a-a0d3-4fe0-a2cf-a51e68c8343d.png)
+
+![2](https://github.com/Mehrshad-Ghorbanzadeh/BI/assets/53825204/2b19606a-c3cf-49e2-b3f7-9f549107d66e)
 
 
 The probability density function for random variables is in accordance with Eq. (2).
