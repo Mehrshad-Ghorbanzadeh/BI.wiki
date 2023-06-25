@@ -23,14 +23,13 @@
 This example has a nonlinear limit state function in physical space as Eq. (1) [1,2].
 
 
-![2](https://github.com/Mehrshad-Ghorbanzadeh/BI/assets/53825204/b7c65966-5cf2-4d48-a3b4-4f46dc58cccb)
-
+![1687680082357](https://github.com/Mehrshad-Ghorbanzadeh/BI/assets/53825204/7725e106-5458-40f0-a782-e21dca310143)
 
 
 Table 1 shows the correlation matrix, the number, and the statistical moment of random variables for this example.
 
 
-![2](https://github.com/Mehrshad-Ghorbanzadeh/BI/assets/53825204/2b19606a-c3cf-49e2-b3f7-9f549107d66e)
+![2](https://github.com/Mehrshad-Ghorbanzadeh/BI/assets/53825204/b7c65966-5cf2-4d48-a3b4-4f46dc58cccb)
 
 
 The probability density function for random variables is in accordance with Eq. (2).
