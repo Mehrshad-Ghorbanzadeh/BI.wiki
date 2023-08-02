@@ -197,8 +197,8 @@ TRSQP Method
 
 SLSQP Method
 
+![1](https://github.com/Mehrshad-Ghorbanzadeh/BI/assets/53825204/bdde4477-fcad-4cb5-a2f1-e364d5d12bd2)
 
-![image-678(https://user-images.githubusercontent.com/53825204/220852602-482bf486-dd32-40cc-a082-d440fafc3914.png)
 
 
 ![image-679](https://user-images.githubusercontent.com/53825204/220852626-4d9e0117-ffd7-4910-9f04-55cbef71a82a.png)
