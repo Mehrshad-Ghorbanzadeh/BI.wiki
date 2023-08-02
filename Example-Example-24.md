@@ -170,7 +170,6 @@ This example has a limit state function in physical space as Eq. (1) [1].
 
 
 ![image-1043](https://user-images.githubusercontent.com/53825204/220931116-25fedb51-1fcf-4fba-aa4d-6fccb182d83a.png)
-g)
 
 
 
