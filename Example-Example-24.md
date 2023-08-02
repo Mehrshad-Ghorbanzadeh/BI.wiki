@@ -166,9 +166,7 @@ This example has a limit state function in physical space as Eq. (1) [1].
 
 1.6 Generate Landa Function object: Define > Landa Function
 
-
-![image-1042](https://user-images.githubusercontent.com/53825204/220931110-738442a2-629e-4584-8157-2788c13041f8.pn
-
+![1](https://github.com/Mehrshad-Ghorbanzadeh/BI/assets/53825204/325e6088-f2a0-4978-915b-7c1cf9575ff8)
 
 
 ![image-1043](https://user-images.githubusercontent.com/53825204/220931116-25fedb51-1fcf-4fba-aa4d-6fccb182d83a.png)
