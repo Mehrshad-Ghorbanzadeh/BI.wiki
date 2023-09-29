@@ -22,9 +22,6 @@ E1:
 * First convergence threshold
 
 E2:
-* A float number as the target coefficient of variation of sampling
-
-Random Number Generator:
 * Second convergence threshold
 
 
