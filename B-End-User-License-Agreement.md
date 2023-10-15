@@ -10,12 +10,9 @@ The BI that you are about to access is a reliability analysis tool created by Me
 
 2. You admit to citing this software in any type of dissemination in which this software is used for any purpose, including, but not limited to, in print or online publication in the form of journal papers, conference proceedings, reports, theses, and dissertations, presentations, posters, courses, and workshops, using the following references:
 
-      a. 
+[1] Ghorbanzadeh M, Homami P. An Object-Oriented Computer Program for Structural Reliability Analysis (BI): Components and Methods. Iran J Sci Technol Trans Civ Eng 2023 2023:1–12. https://doi.org/10.1007/S40996-023-01244-1.
 
-      b. 
-
-      c. 
-
+ 
 3. In no event shall the owners and developers of the software, be liable to any party for direct, indirect, special, incidental, or consequential damages, including lost profits, loss of data, business interruption, or any other commercial damages or losses arising out of the use of the software and its documentation, even if owners and developers of the software have been advised of the possibility of such damage.
 
 4. The owners and developers of the software, specifically disclaim any warranties, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose. The owners and developers of the software, have no obligations to provide maintenance, support, updates, enhancements, or modifications.
